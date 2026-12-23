@@ -38,18 +38,26 @@ def load_drug_means(root: Path) -> pd.DataFrame:
                     if value["evidence_supported"]:
                         rows.append({
                             "method": method, "fold": fold, "drug": drug,
+                            "seed": run.get("seed", run.get("train_seed")),
                             "auc": value["auc"], "mean_gate": value.get("mean_gate", np.nan),
                         })
     df = pd.DataFrame(rows)
-    means = df.groupby(["method", "fold", "drug"], as_index=False).agg(
-        auc=("auc", "mean"), mean_gate=("mean_gate", "mean")
+    # Pair each seed's evidence run with the same seed's no-evidence run, so
+    # the per-seed spread of the utility survives into the figure as error
+    # bars instead of being averaged away.
+    paired = df[df.method == METHOD].merge(
+        df[df.method == "zero"][["fold", "seed", "drug", "auc"]],
+        on=["fold", "seed", "drug"], suffixes=("", "_zero"), how="inner",
     )
-    pivot = means[means.method == METHOD].merge(
-        means[means.method == "zero"][["fold", "drug", "auc"]],
-        on=["fold", "drug"], suffixes=("", "_zero"),
+    paired["utility"] = paired["auc"] - paired["auc_zero"]
+    out = paired.groupby(["fold", "drug"], as_index=False).agg(
+        mean_gate=("mean_gate", "mean"),
+        gate_sd=("mean_gate", "std"),
+        utility=("utility", "mean"),
+        utility_sd=("utility", "std"),
+        n_seeds=("utility", "size"),
     )
-    pivot["utility"] = pivot["auc"] - pivot["auc_zero"]
-    return pivot[["fold", "drug", "mean_gate", "utility"]]
+    return out.fillna({"gate_sd": 0.0, "utility_sd": 0.0})
 
 
 def main() -> None:
@@ -58,6 +66,10 @@ def main() -> None:
         data = load_drug_means(root)
         rho, p = spearmanr(data["mean_gate"], data["utility"])
         ax.axhline(0, color="#666666", linewidth=0.9, zorder=1)
+        ax.errorbar(data["mean_gate"], data["utility"],
+                    xerr=data["gate_sd"], yerr=data["utility_sd"],
+                    fmt="none", ecolor=color, elinewidth=0.9, capsize=2.5,
+                    alpha=0.55, zorder=2)
         ax.scatter(data["mean_gate"], data["utility"], s=64, color=color,
                    edgecolor="white", linewidth=0.8, zorder=3)
         for _, row in data.iterrows():
