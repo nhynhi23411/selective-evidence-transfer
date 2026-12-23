@@ -1,0 +1,8 @@
+base_tier2_config: configs/full_v2_gated_tier2.yaml
+base_tier3_config: configs/phenomenon_dev_tier3.yaml
+output_dir: checkpoints/repro_run1
+ablation_seed: 20260822
+variants:
+  observed:
+    evidence_coverage: observed
+    evidence_mode: observed

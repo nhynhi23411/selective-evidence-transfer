@@ -1,0 +1,34 @@
+node_dim: 64
+hidden_dim: 64
+latent_dim: 64
+threshold: 0.3
+ar_encoder_layers: 1
+ar_decoder_sabs: 1
+dropout: 0.1
+readout_mode: masked_mean
+gate_hidden_dim: 64
+safe_residual: true
+transfer_scale_init: 0.0
+evidence_density_normalization: none
+evidence_density_abstention: "fixed:3"
+node_init:
+  variant: evidence_gated_matched
+  evidence_coverage: observed
+  evidence_mode: observed
+  freeze_bridge_output: true
+  tier1_checkpoint: checkpoints/full_v2/tier1_full_3ep.pt
+  drug_conditioned_evidence_path: checkpoints/drug_conditioned_evidence_audit/drug_conditioned_positive_evidence.json
+  pretrained_pair_evidence_path: checkpoints/pretrained_pair_evidence/evidence.pt
+  num_pathways: 13
+train:
+  batch_size: 32
+  lr: 0.0005
+  weight_decay: 1.0e-05
+  epochs: 10
+  seed: 0
+  response_loss: bce
+  kl_weight: 0.001
+  checkpoint_out: checkpoints/pretrained_pair_ctrl_fixed3/observed/tier2.pt
+data:
+  csv_path: data_real/tier2_cell_line.csv
+  max_rows: null

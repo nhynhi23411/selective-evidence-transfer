@@ -1,0 +1,14 @@
+base_config: configs/pretrained_pair_mean_tier2.yaml
+output_dir: checkpoints/pretrained_pair_heldout_drug_cv
+ablation_seed: 20260822
+eval_frac: 0.2
+split_protocol: heldout_drug_cv
+n_folds: 4
+fold_seed: 20260822
+seed_start: 40
+n_seeds: 4
+conditions:
+  observed: observed
+  zero: zero
+  drug_shuffle: drug_shuffle
+  pathway_shuffle: pathway_shuffle

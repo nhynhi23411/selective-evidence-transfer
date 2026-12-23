@@ -1,0 +1,15 @@
+base_tier2_config: configs/safe_residual_matched_tier2.yaml
+base_tier3_config: configs/safe_residual_dev_tier3.yaml
+output_dir: checkpoints/safe_residual_corrected
+ablation_seed: 20260821
+
+variants:
+  observed:
+    evidence_coverage: observed
+    evidence_mode: observed
+  evidence_pathway_shuffle:
+    evidence_coverage: observed
+    evidence_mode: pathway_shuffle
+  evidence_zero:
+    evidence_coverage: observed
+    evidence_mode: zero

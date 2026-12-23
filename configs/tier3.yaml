@@ -1,0 +1,23 @@
+# Tang 3 -- Patient Response fine-tuning (de cuong Muc 4.4, 5, 7.3)
+tier2_checkpoint: "checkpoints/tier2.pt"
+ar_encoder_layers: 2
+ar_decoder_sabs: 1
+dropout: 0.1
+
+train:
+  batch_size: 8
+  lr: 0.0001
+  weight_decay: 0.00001
+  epochs: 60
+  train_frac: 0.7        # DeepSADR's 7:3 split
+  n_seeds: 10             # de cuong Muc 7.3: >= 10 seeds required for significance testing
+  checkpoint_out: "checkpoints/tier3.pt"
+
+data:
+  csv_path: null   # TCGA-derived CSV (drug_smiles, response, gene_*); null => synthetic
+  synthetic_n: 80
+  synthetic_num_genes: 40
+
+eval:
+  bootstrap_n: 10000
+  compare_against_scores_csv: null   # optional: per-seed DeepSADR-goc AUC scores for compare_methods()

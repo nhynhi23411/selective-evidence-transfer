@@ -1,0 +1,25 @@
+# Kieu 2 -- Gop lai kieu naive: dung dung cong thuc BRIDGE(k) = mean{...}
+# nhu ban de cuong GOC truoc khi co de xuat cai tien (Muc 4.3 truoc chinh sua).
+ar_decoder_sabs: 1
+ar_encoder_layers: 2
+data:
+  csv_path: data_real/tier2_cell_line.csv   # 13,282 real (cell-line, drug) rows
+  synthetic_n: 8
+  synthetic_num_genes: 12
+dropout: 0.1
+hidden_dim: 128
+latent_dim: 128
+node_dim: 128   # must match Tier-1 shared_dim (train_stage2.py auto-checks/overrides this)
+node_init:
+  freeze_bridge_output: true
+  num_pathways: 13   # matches DeepSADR's real 13 ENRICH() pathway clusters
+  tier1_checkpoint: checkpoints/comparison/tier1_shared.pt
+  variant: bridge_mean
+threshold: 0.3
+train:
+  batch_size: 16
+  checkpoint_out: checkpoints/comparison/kieu2_gop_naive_tier2.pt
+  epochs: 3
+  lr: 0.0005
+  seed: 0
+  weight_decay: 1.0e-05

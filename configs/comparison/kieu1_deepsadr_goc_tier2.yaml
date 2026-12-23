@@ -1,0 +1,26 @@
+# Kieu 1a -- DeepSADR nguyen ban (lam rieng, khong dung Tang 1/BRIDGE gi ca).
+# node_init.variant: from_scratch => node feature la bang embedding hoc tu
+# dau, dung y nhu DeepSADR goc, khong co tri thuc binding nao duoc bom vao.
+ar_decoder_sabs: 1
+ar_encoder_layers: 2
+data:
+  csv_path: data_real/tier2_cell_line.csv   # 13,282 real (cell-line, drug) rows
+  synthetic_n: 8
+  synthetic_num_genes: 12
+dropout: 0.1
+hidden_dim: 128
+latent_dim: 128
+node_dim: 128   # matches Tier-1 shared_dim so all 3 Kieu have equal model capacity
+node_init:
+  freeze_bridge_output: true
+  num_pathways: 13   # matches DeepSADR's real 13 ENRICH() pathway clusters
+  tier1_checkpoint: null   # not used for from_scratch
+  variant: from_scratch
+threshold: 0.3
+train:
+  batch_size: 16
+  checkpoint_out: checkpoints/comparison/kieu1_deepsadr_goc_tier2.pt
+  epochs: 3
+  lr: 0.0005
+  seed: 0
+  weight_decay: 1.0e-05

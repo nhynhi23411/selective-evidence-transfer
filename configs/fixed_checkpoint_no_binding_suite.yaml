@@ -1,0 +1,7 @@
+base_tier2_config: configs/full_v1_baseline_tier2.yaml
+base_tier3_config: configs/phenomenon_dev_tier3.yaml
+output_dir: checkpoints/fixed_checkpoint_audit
+ablation_seed: 20260822
+variants:
+  no_binding:
+    tier2_config: configs/full_v1_baseline_tier2.yaml

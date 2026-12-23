@@ -1,0 +1,23 @@
+tier2_checkpoint: checkpoints/pretrained_pair_fixed_corruption/local_fold3_seed50/tier2.pt
+ar_encoder_layers: 1
+ar_decoder_sabs: 1
+dropout: 0.1
+train:
+  batch_size: 16
+  lr: 0.0001
+  weight_decay: 1.0e-05
+  epochs: 2
+  train_frac: 0.7
+  n_seeds: 1
+  seed_start: 40
+  stratify_by_drug: false
+  split_protocol: held_out_drug
+  held_out_drug: Sorafenib
+  response_loss: bce
+data:
+  csv_path: data_real/tier3_patient_tcga_only.csv
+  max_rows: null
+eval:
+  primary_metric: macro_auc
+  bootstrap_n: 1000
+  compare_against_scores_csv: null

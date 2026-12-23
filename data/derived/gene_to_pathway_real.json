@@ -1,0 +1,4048 @@
+{
+  "cluster_names": [
+    "metabolic pathway",
+    "signal pathway",
+    "Cell growth and differentiation pathway",
+    "Cell cycle and proliferation pathway",
+    "Immune-related pathway",
+    "Cell transport and localization pathway",
+    "Cell stress and apoptosis pathway",
+    "Cytoskeleton and cell motor pathway",
+    "Disease-associated pathway",
+    "Other pathway",
+    "Cancer pathway",
+    "Unknow pathway",
+    "Gene expression regulation pathway"
+  ],
+  "gene_to_cluster": {
+    "A1BG": [],
+    "A2M": [],
+    "ABCC3": [
+      "Cell transport and localization pathway"
+    ],
+    "ABLIM1": [
+      "Other pathway"
+    ],
+    "ACAA2": [
+      "metabolic pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "ACP5": [],
+    "ACSL1": [],
+    "ACSL5": [],
+    "ACTA2": [
+      "Other pathway"
+    ],
+    "ACTG2": [
+      "Other pathway"
+    ],
+    "ACTN1": [
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "ACTR3": [
+      "Gene expression regulation pathway"
+    ],
+    "ADAM9": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "ADAMTS1": [
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "ADAP1": [
+      "signal pathway"
+    ],
+    "ADM": [
+      "Immune-related pathway"
+    ],
+    "ADORA3": [
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "AEBP1": [
+      "Cell transport and localization pathway",
+      "Gene expression regulation pathway"
+    ],
+    "AFDN": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "AGPAT2": [
+      "Immune-related pathway"
+    ],
+    "AGR2": [
+      "Immune-related pathway",
+      "Other pathway"
+    ],
+    "AGR3": [],
+    "AGRN": [
+      "Cell growth and differentiation pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "AGT": [
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "AHNAK": [
+      "Cell transport and localization pathway"
+    ],
+    "AHNAK2": [
+      "Cell transport and localization pathway"
+    ],
+    "AHR": [
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "AIF1": [
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "AIF1L": [],
+    "AK4": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "AKAP12": [],
+    "AKR1B1": [
+      "metabolic pathway"
+    ],
+    "AKR1B10": [
+      "metabolic pathway"
+    ],
+    "AKR1C1": [
+      "metabolic pathway"
+    ],
+    "AKR1C2": [
+      "metabolic pathway",
+      "Cell cycle and proliferation pathway"
+    ],
+    "AKR1C3": [
+      "metabolic pathway",
+      "Cell cycle and proliferation pathway"
+    ],
+    "ALCAM": [],
+    "ALDH1A1": [
+      "metabolic pathway"
+    ],
+    "ALDH1A3": [],
+    "ALDH2": [],
+    "ALDH3A2": [
+      "Cell growth and differentiation pathway"
+    ],
+    "ALDH3B1": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "ALDH3B2": [],
+    "ALDH7A1": [],
+    "ALDOC": [],
+    "ALOX5AP": [],
+    "AMOTL1": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "AMOTL2": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "ANG": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "ANGPTL4": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "ANKH": [
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway"
+    ],
+    "ANKRD1": [
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "ANO1": [
+      "Cell transport and localization pathway"
+    ],
+    "ANPEP": [
+      "metabolic pathway"
+    ],
+    "ANTXR1": [],
+    "ANTXR2": [],
+    "ANXA1": [
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "ANXA11": [],
+    "ANXA2": [
+      "Gene expression regulation pathway"
+    ],
+    "ANXA3": [
+      "Immune-related pathway"
+    ],
+    "ANXA4": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "ANXA5": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "ANXA8": [],
+    "AOPEP": [
+      "Cell transport and localization pathway"
+    ],
+    "AP1M2": [],
+    "APBB1": [
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "APLP1": [
+      "Cell growth and differentiation pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "APLP2": [
+      "Cell growth and differentiation pathway",
+      "Other pathway"
+    ],
+    "APOBEC3C": [
+      "Immune-related pathway"
+    ],
+    "APOC1": [],
+    "APOD": [
+      "metabolic pathway",
+      "Other pathway"
+    ],
+    "APOE": [
+      "metabolic pathway",
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "APOL1": [
+      "Immune-related pathway"
+    ],
+    "APP": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "AQP1": [
+      "Cell growth and differentiation pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "AQP3": [
+      "Cell growth and differentiation pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "ARHGAP23": [],
+    "ARHGAP27": [
+      "signal pathway",
+      "Cell transport and localization pathway"
+    ],
+    "ARHGAP29": [],
+    "ARHGAP4": [
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway"
+    ],
+    "ARHGAP42": [],
+    "ARHGDIB": [],
+    "ARHGEF17": [],
+    "ARL4C": [],
+    "ARMCX3": [],
+    "ARPC1B": [],
+    "ASAH1": [],
+    "ASNS": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "ASPH": [
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "ASPHD1": [],
+    "ASRGL1": [
+      "Cell transport and localization pathway"
+    ],
+    "ASS1": [],
+    "ATF3": [
+      "Cell cycle and proliferation pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "ATF5": [
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "ATP1A1": [],
+    "ATP1B1": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "ATP1B3": [
+      "Cell transport and localization pathway"
+    ],
+    "ATP2B4": [
+      "Cell transport and localization pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "ATP6V0E2": [],
+    "ATP8B2": [],
+    "ATP9A": [],
+    "AURKB": [],
+    "AUTS2": [
+      "Gene expression regulation pathway"
+    ],
+    "AXL": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "AZGP1": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "B2M": [],
+    "B4GALNT1": [],
+    "B4GALNT4": [],
+    "B4GALT1": [],
+    "BACE2": [
+      "Cell transport and localization pathway"
+    ],
+    "BAIAP2": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "BAIAP2L1": [
+      "Cell transport and localization pathway"
+    ],
+    "BAMBI": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Gene expression regulation pathway"
+    ],
+    "BASP1": [
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "BCAM": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "BCAR1": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "BCAR3": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway"
+    ],
+    "BCAT1": [],
+    "BCL3": [
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "BCL9L": [
+      "Gene expression regulation pathway"
+    ],
+    "BDH1": [],
+    "BEX1": [
+      "Cell growth and differentiation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "BEX2": [
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "BEX3": [],
+    "BEX4": [
+      "Cell cycle and proliferation pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "BGN": [],
+    "BHLHE40": [
+      "Gene expression regulation pathway"
+    ],
+    "BHLHE41": [],
+    "BIN1": [],
+    "BIRC3": [
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "BLVRA": [
+      "metabolic pathway"
+    ],
+    "BLVRB": [
+      "metabolic pathway"
+    ],
+    "BMERB1": [],
+    "BMP4": [
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "BMP7": [
+      "Cell growth and differentiation pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "BNIP3": [
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "BSCL2": [],
+    "BST2": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway"
+    ],
+    "BTG2": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "BZW1": [],
+    "C12orf75": [],
+    "C15orf48": [],
+    "C19orf33": [],
+    "C1QA": [
+      "Immune-related pathway",
+      "Other pathway"
+    ],
+    "C1QB": [
+      "Immune-related pathway"
+    ],
+    "C1QC": [
+      "Immune-related pathway"
+    ],
+    "C1QTNF5": [],
+    "C1R": [
+      "Immune-related pathway"
+    ],
+    "C1S": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway"
+    ],
+    "C1orf116": [],
+    "C2": [
+      "Cell transport and localization pathway"
+    ],
+    "C2orf74": [],
+    "C3": [
+      "Immune-related pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "C3orf14": [],
+    "C4A": [
+      "Immune-related pathway"
+    ],
+    "C4B": [
+      "Immune-related pathway"
+    ],
+    "C6orf132": [],
+    "C7": [
+      "Cell transport and localization pathway"
+    ],
+    "CA12": [],
+    "CA2": [],
+    "CA9": [],
+    "CADM1": [
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "CADM4": [
+      "Cell cycle and proliferation pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "CALD1": [
+      "Other pathway"
+    ],
+    "CALU": [],
+    "CAMK2N1": [],
+    "CAP2": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "CAPG": [],
+    "CAPN2": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "CAPS": [],
+    "CAPZA2": [
+      "Cell transport and localization pathway"
+    ],
+    "CASP1": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "CASP4": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "CAV1": [
+      "metabolic pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "CAV2": [
+      "signal pathway",
+      "Other pathway"
+    ],
+    "CAVIN1": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "CAVIN3": [],
+    "CBLC": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "CBR1": [],
+    "CCDC80": [
+      "Other pathway"
+    ],
+    "CCL18": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway"
+    ],
+    "CCL19": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "CCL2": [
+      "signal pathway",
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "CCL20": [
+      "Immune-related pathway"
+    ],
+    "CCL21": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "CCL5": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway"
+    ],
+    "CCN1": [
+      "signal pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "CCN2": [
+      "Cell growth and differentiation pathway"
+    ],
+    "CCNB1": [
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "CCND1": [
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "CD109": [],
+    "CD14": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "CD151": [
+      "Cell transport and localization pathway"
+    ],
+    "CD163": [],
+    "CD24": [
+      "metabolic pathway",
+      "signal pathway",
+      "Cell transport and localization pathway"
+    ],
+    "CD276": [
+      "Immune-related pathway"
+    ],
+    "CD44": [
+      "signal pathway",
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "CD46": [
+      "Immune-related pathway",
+      "Other pathway"
+    ],
+    "CD47": [
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "CD52": [],
+    "CD53": [],
+    "CD55": [
+      "Immune-related pathway"
+    ],
+    "CD59": [],
+    "CD68": [],
+    "CD70": [],
+    "CD74": [
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "CD81": [
+      "signal pathway",
+      "Gene expression regulation pathway"
+    ],
+    "CD82": [],
+    "CD9": [],
+    "CD99": [
+      "Cell transport and localization pathway"
+    ],
+    "CDC20": [
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway"
+    ],
+    "CDC42BPB": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "CDC42EP1": [],
+    "CDC42EP3": [],
+    "CDC42EP5": [],
+    "CDCA7": [
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "CDCA7L": [
+      "Cell cycle and proliferation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "CDCP1": [],
+    "CDH1": [
+      "Cell transport and localization pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "CDH11": [
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway"
+    ],
+    "CDH15": [
+      "Cell transport and localization pathway"
+    ],
+    "CDH2": [
+      "Cell transport and localization pathway"
+    ],
+    "CDK2AP1": [
+      "Gene expression regulation pathway"
+    ],
+    "CDKN1A": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "CDKN2A": [],
+    "CDKN2C": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "CEACAM5": [
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "CELSR1": [
+      "Cell growth and differentiation pathway",
+      "Other pathway"
+    ],
+    "CEMIP2": [],
+    "CENPF": [
+      "Cell transport and localization pathway"
+    ],
+    "CENPV": [],
+    "CENPW": [],
+    "CERCAM": [
+      "Cell transport and localization pathway"
+    ],
+    "CES1": [
+      "Other pathway"
+    ],
+    "CFB": [
+      "Cell transport and localization pathway"
+    ],
+    "CFH": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway"
+    ],
+    "CFI": [
+      "Immune-related pathway"
+    ],
+    "CFL2": [],
+    "CHCHD10": [],
+    "CHI3L1": [
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "CHN1": [],
+    "CHPF": [],
+    "CIRBP": [],
+    "CITED2": [
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "CKAP4": [],
+    "CKB": [
+      "Other pathway"
+    ],
+    "CKMT1B": [],
+    "CKS1B": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "CKS2": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "CLDN1": [
+      "Cell transport and localization pathway"
+    ],
+    "CLDN3": [
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "CLDN4": [
+      "Cell transport and localization pathway"
+    ],
+    "CLDN7": [],
+    "CLIC1": [
+      "Cell transport and localization pathway"
+    ],
+    "CLIC4": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "CLU": [
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "CMBL": [],
+    "CMTM3": [],
+    "CMTM7": [],
+    "CNDP2": [
+      "Cell transport and localization pathway"
+    ],
+    "CNKSR3": [],
+    "CNN1": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "CNN2": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "CNN3": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "COCH": [],
+    "COL10A1": [
+      "Cell growth and differentiation pathway",
+      "Other pathway"
+    ],
+    "COL12A1": [],
+    "COL16A1": [
+      "Other pathway"
+    ],
+    "COL17A1": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "COL18A1": [
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Other pathway"
+    ],
+    "COL1A1": [
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "COL1A2": [
+      "signal pathway",
+      "Cell growth and differentiation pathway"
+    ],
+    "COL3A1": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "COL4A1": [
+      "Other pathway"
+    ],
+    "COL4A2": [
+      "Other pathway"
+    ],
+    "COL5A1": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "COL5A2": [],
+    "COL6A1": [],
+    "COL6A2": [],
+    "COL6A3": [],
+    "COL7A1": [
+      "Other pathway"
+    ],
+    "COL8A1": [
+      "Other pathway"
+    ],
+    "COMP": [
+      "Cell growth and differentiation pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "COPZ2": [],
+    "CORO1A": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "COTL1": [],
+    "COX6C": [],
+    "COX7A1": [],
+    "CP": [],
+    "CPA4": [
+      "Cell transport and localization pathway"
+    ],
+    "CPE": [
+      "Cell transport and localization pathway"
+    ],
+    "CPNE7": [],
+    "CPVL": [
+      "Cell transport and localization pathway"
+    ],
+    "CRABP1": [],
+    "CRABP2": [
+      "Gene expression regulation pathway"
+    ],
+    "CRB3": [],
+    "CREB3L1": [
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "CRIM1": [
+      "Cell growth and differentiation pathway"
+    ],
+    "CRIP1": [
+      "Cell growth and differentiation pathway",
+      "Other pathway"
+    ],
+    "CRIP2": [],
+    "CRYAB": [
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "CRYL1": [],
+    "CSF1": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "CSRP1": [],
+    "CSRP2": [],
+    "CST1": [],
+    "CST3": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "CSTA": [],
+    "CSTB": [],
+    "CTBP2": [
+      "Cell cycle and proliferation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "CTHRC1": [],
+    "CTNNA1": [
+      "Cell transport and localization pathway"
+    ],
+    "CTNND1": [
+      "signal pathway",
+      "Cell transport and localization pathway"
+    ],
+    "CTSB": [
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "CTSC": [
+      "Cell transport and localization pathway"
+    ],
+    "CTSD": [
+      "Cell transport and localization pathway"
+    ],
+    "CTSF": [
+      "Cell transport and localization pathway"
+    ],
+    "CTSH": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "CTSK": [
+      "Cell transport and localization pathway"
+    ],
+    "CTSZ": [
+      "metabolic pathway",
+      "Cell transport and localization pathway"
+    ],
+    "CTTN": [
+      "Cell transport and localization pathway"
+    ],
+    "CUEDC1": [],
+    "CX3CL1": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "CXCL1": [
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway"
+    ],
+    "CXCL10": [
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "CXCL12": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "CXCL14": [],
+    "CXCL16": [
+      "Cell transport and localization pathway"
+    ],
+    "CXCL17": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway"
+    ],
+    "CXCL9": [
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway"
+    ],
+    "CXCR4": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "CXXC5": [],
+    "CYB561": [],
+    "CYB5A": [],
+    "CYBA": [
+      "Immune-related pathway"
+    ],
+    "CYBRD1": [],
+    "CYFIP2": [
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "CYP1B1": [
+      "metabolic pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway"
+    ],
+    "CYP27A1": [],
+    "DAB2": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "DAPK1": [
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "DAPL1": [],
+    "DBI": [],
+    "DBN1": [
+      "Cell growth and differentiation pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "DBNDD1": [
+      "signal pathway"
+    ],
+    "DBNDD2": [
+      "signal pathway"
+    ],
+    "DCBLD2": [
+      "Other pathway"
+    ],
+    "DCN": [
+      "Gene expression regulation pathway"
+    ],
+    "DCXR": [
+      "metabolic pathway"
+    ],
+    "DDAH1": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "DDAH2": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "DDIT4": [
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "DDR1": [
+      "signal pathway"
+    ],
+    "DEFB1": [
+      "Immune-related pathway"
+    ],
+    "DENND2B": [],
+    "DEPP1": [
+      "Other pathway"
+    ],
+    "DES": [
+      "Other pathway"
+    ],
+    "DGKA": [],
+    "DHCR24": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway"
+    ],
+    "DHRS3": [
+      "metabolic pathway",
+      "Other pathway"
+    ],
+    "DHRS7": [],
+    "DKK1": [
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "DKK3": [
+      "signal pathway"
+    ],
+    "DLC1": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "DMKN": [],
+    "DNALI1": [],
+    "DNM1": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "DPP7": [
+      "Cell transport and localization pathway"
+    ],
+    "DPYSL2": [
+      "Cell growth and differentiation pathway"
+    ],
+    "DPYSL3": [
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "DSC2": [],
+    "DSG2": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "DSP": [
+      "Other pathway"
+    ],
+    "DST": [
+      "Other pathway"
+    ],
+    "DSTN": [],
+    "DTX3": [
+      "signal pathway",
+      "Cell transport and localization pathway"
+    ],
+    "DUSP1": [
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "DUSP23": [],
+    "DUSP4": [],
+    "DUSP5": [
+      "signal pathway"
+    ],
+    "DUSP6": [
+      "signal pathway"
+    ],
+    "DZIP1": [
+      "Cell growth and differentiation pathway"
+    ],
+    "ECHDC2": [
+      "metabolic pathway"
+    ],
+    "ECI2": [
+      "metabolic pathway"
+    ],
+    "ECM1": [],
+    "EEF1A2": [],
+    "EFEMP1": [
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "EFEMP2": [],
+    "EFHD1": [],
+    "EFNA1": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "EFNB2": [
+      "Cell cycle and proliferation pathway",
+      "Other pathway"
+    ],
+    "EGFL7": [],
+    "EGFR": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Gene expression regulation pathway"
+    ],
+    "EGR1": [
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "EHD2": [],
+    "EHF": [
+      "Gene expression regulation pathway"
+    ],
+    "EID1": [],
+    "EIF4EBP1": [],
+    "ELAPOR1": [],
+    "ELF3": [
+      "Immune-related pathway",
+      "Gene expression regulation pathway"
+    ],
+    "ELL2": [],
+    "ELN": [],
+    "ELOVL5": [],
+    "EMB": [
+      "Other pathway"
+    ],
+    "EMILIN1": [
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "EMP1": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "EMP2": [
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "EMP3": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "ENAH": [
+      "Other pathway"
+    ],
+    "ENC1": [
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "ENG": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "ENO1": [],
+    "ENO2": [],
+    "EPAS1": [
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "EPB41L1": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "EPB41L2": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "EPCAM": [
+      "Cell cycle and proliferation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "EPDR1": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "EPHA2": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "EPHB2": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "EPHB4": [],
+    "EPHX1": [],
+    "EPN3": [],
+    "EPS8": [],
+    "EPS8L1": [],
+    "EPS8L2": [],
+    "ERAP2": [
+      "Cell transport and localization pathway"
+    ],
+    "ERBB2": [
+      "signal pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "ERBB3": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "ERRFI1": [
+      "signal pathway"
+    ],
+    "ESPN": [],
+    "ESRP1": [
+      "Cell transport and localization pathway"
+    ],
+    "ESRP2": [
+      "Cell transport and localization pathway"
+    ],
+    "ETFB": [
+      "metabolic pathway"
+    ],
+    "ETS1": [
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "ETS2": [
+      "Cell growth and differentiation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "ETV4": [
+      "Cell growth and differentiation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "ETV5": [
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "EVL": [
+      "Cell growth and differentiation pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "EXT1": [],
+    "EZR": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "F11R": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "F2RL1": [
+      "signal pathway",
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Gene expression regulation pathway"
+    ],
+    "F3": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "FABP3": [
+      "metabolic pathway",
+      "Cell cycle and proliferation pathway"
+    ],
+    "FABP4": [],
+    "FABP5": [],
+    "FADS1": [
+      "Cell growth and differentiation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "FADS2": [],
+    "FADS3": [
+      "metabolic pathway"
+    ],
+    "FAM107B": [],
+    "FAM114A1": [],
+    "FAM126A": [
+      "Cell growth and differentiation pathway"
+    ],
+    "FAM171A1": [],
+    "FAM20C": [],
+    "FAM3B": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "FAM83H": [
+      "Cell transport and localization pathway"
+    ],
+    "FARP1": [],
+    "FAS": [],
+    "FASN": [],
+    "FAT1": [
+      "Cell transport and localization pathway"
+    ],
+    "FBLIM1": [],
+    "FBLN1": [
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "FBN1": [
+      "metabolic pathway",
+      "Cell growth and differentiation pathway"
+    ],
+    "FBP1": [],
+    "FBXO17": [],
+    "FBXO32": [
+      "Cell transport and localization pathway"
+    ],
+    "FCER1G": [
+      "Immune-related pathway"
+    ],
+    "FCGR3A": [],
+    "FCGRT": [],
+    "FERMT2": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "FGFR1": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway"
+    ],
+    "FGFR3": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway"
+    ],
+    "FGFR4": [
+      "metabolic pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "FGFRL1": [],
+    "FHL1": [],
+    "FHL2": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "FKBP10": [],
+    "FKBP11": [],
+    "FKBP9": [],
+    "FLNA": [
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "FLNB": [],
+    "FMNL1": [
+      "Cell transport and localization pathway"
+    ],
+    "FMOD": [],
+    "FN1": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "FOLR1": [
+      "signal pathway",
+      "Cell transport and localization pathway"
+    ],
+    "FOS": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "FOSB": [
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "FOSL1": [
+      "Cell cycle and proliferation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "FOSL2": [
+      "Gene expression regulation pathway"
+    ],
+    "FOXA1": [
+      "Gene expression regulation pathway"
+    ],
+    "FOXM1": [
+      "Cell cycle and proliferation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "FRMD4A": [],
+    "FRMD6": [],
+    "FSCN1": [
+      "Cell transport and localization pathway"
+    ],
+    "FST": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "FSTL1": [
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "FSTL3": [
+      "Gene expression regulation pathway"
+    ],
+    "FTH1": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "FTL": [],
+    "FUCA2": [],
+    "FXYD3": [
+      "Cell transport and localization pathway"
+    ],
+    "FXYD5": [],
+    "FXYD6": [],
+    "FYN": [
+      "signal pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "GABARAPL1": [],
+    "GADD45B": [
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "GAMT": [
+      "Other pathway"
+    ],
+    "GAS6": [
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "GATA2": [
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "GATM": [],
+    "GBP1": [
+      "Immune-related pathway"
+    ],
+    "GBP2": [
+      "Immune-related pathway"
+    ],
+    "GBP3": [
+      "Immune-related pathway"
+    ],
+    "GCHFR": [],
+    "GDF15": [
+      "signal pathway"
+    ],
+    "GGH": [],
+    "GGT1": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway"
+    ],
+    "GJA1": [
+      "Cell growth and differentiation pathway",
+      "Immune-related pathway",
+      "Other pathway"
+    ],
+    "GJB1": [
+      "Cell growth and differentiation pathway"
+    ],
+    "GJB2": [
+      "Cell transport and localization pathway"
+    ],
+    "GLIPR1": [],
+    "GLRX": [],
+    "GLUL": [],
+    "GNAI1": [],
+    "GNAS": [
+      "signal pathway"
+    ],
+    "GNG12": [],
+    "GOLM1": [],
+    "GPC1": [
+      "Cell transport and localization pathway"
+    ],
+    "GPNMB": [
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "GPR176": [
+      "Other pathway"
+    ],
+    "GPRC5A": [],
+    "GPRC5B": [],
+    "GPRC5C": [],
+    "GPX1": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "GPX2": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "GPX3": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "GPX8": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "GRB10": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "GRB7": [
+      "Cell transport and localization pathway"
+    ],
+    "GRIK5": [],
+    "GSDMD": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "GSDME": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway"
+    ],
+    "GSN": [
+      "Cell growth and differentiation pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "GSTA1": [
+      "metabolic pathway"
+    ],
+    "GSTA4": [],
+    "GSTM1": [
+      "metabolic pathway"
+    ],
+    "GSTM2": [],
+    "GSTM4": [],
+    "GSTP1": [
+      "metabolic pathway",
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "GTF2I": [
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "GULP1": [
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "GYPC": [],
+    "H1-0": [],
+    "H1-2": [],
+    "H2AC19": [],
+    "H2AC6": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "H2AJ": [],
+    "H2AW": [],
+    "H2AZ1": [
+      "Gene expression regulation pathway"
+    ],
+    "H2BC12": [],
+    "H2BC5": [],
+    "HBA2": [
+      "Immune-related pathway"
+    ],
+    "HBB": [
+      "Immune-related pathway"
+    ],
+    "HCFC1R1": [],
+    "HDGFL3": [],
+    "HEG1": [
+      "Cell growth and differentiation pathway"
+    ],
+    "HES1": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "HES6": [
+      "Gene expression regulation pathway"
+    ],
+    "HGD": [],
+    "HIF1A": [
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "HK1": [
+      "metabolic pathway",
+      "Immune-related pathway"
+    ],
+    "HLA-A": [
+      "Immune-related pathway"
+    ],
+    "HLA-B": [
+      "Cell growth and differentiation pathway",
+      "Immune-related pathway"
+    ],
+    "HLA-C": [
+      "Immune-related pathway"
+    ],
+    "HLA-DMA": [],
+    "HLA-DMB": [],
+    "HLA-DPA1": [],
+    "HLA-DPB1": [],
+    "HLA-DQA1": [],
+    "HLA-DQB1": [],
+    "HLA-DRA": [],
+    "HLA-DRB1": [],
+    "HLA-E": [
+      "Immune-related pathway"
+    ],
+    "HLA-F": [],
+    "HMGA1": [
+      "Cell cycle and proliferation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "HMGA2": [
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "HMGB2": [
+      "Immune-related pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "HMGB3": [
+      "Immune-related pathway"
+    ],
+    "HMGCS2": [],
+    "HMGN5": [
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "HMOX1": [
+      "metabolic pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "HNMT": [],
+    "HOMER3": [],
+    "HOPX": [
+      "Gene expression regulation pathway"
+    ],
+    "HOXB3": [
+      "Gene expression regulation pathway"
+    ],
+    "HOXB7": [
+      "Gene expression regulation pathway"
+    ],
+    "HOXC10": [
+      "Cell cycle and proliferation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "HP": [
+      "Immune-related pathway"
+    ],
+    "HPCAL1": [
+      "signal pathway"
+    ],
+    "HPN": [
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "HSD17B11": [],
+    "HSPA1A": [
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "HSPB1": [
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "HSPB6": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "HSPB8": [],
+    "HSPG2": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway"
+    ],
+    "HTRA1": [
+      "Cell transport and localization pathway"
+    ],
+    "HTRA3": [
+      "Cell transport and localization pathway"
+    ],
+    "ICA1": [],
+    "ICAM1": [
+      "Cell transport and localization pathway"
+    ],
+    "ID1": [
+      "signal pathway",
+      "Other pathway"
+    ],
+    "ID2": [
+      "Cell growth and differentiation pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "ID3": [
+      "Cell growth and differentiation pathway",
+      "Other pathway"
+    ],
+    "ID4": [],
+    "IDH1": [],
+    "IDH2": [],
+    "IDS": [],
+    "IER3": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "IFI16": [
+      "Immune-related pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "IFI27": [
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "IFI27L2": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "IFI30": [],
+    "IFI35": [
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway"
+    ],
+    "IFI44": [],
+    "IFI6": [
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "IFIT1": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "IFIT3": [
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "IFITM1": [
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Cell transport and localization pathway"
+    ],
+    "IFITM2": [
+      "Immune-related pathway"
+    ],
+    "IFITM3": [
+      "Immune-related pathway"
+    ],
+    "IGF2": [],
+    "IGF2BP2": [
+      "Cell growth and differentiation pathway"
+    ],
+    "IGF2BP3": [
+      "Cell growth and differentiation pathway"
+    ],
+    "IGFBP2": [],
+    "IGFBP3": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "IGFBP4": [],
+    "IGFBP5": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "IGFBP6": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway"
+    ],
+    "IGFBP7": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway"
+    ],
+    "IL13RA1": [
+      "signal pathway"
+    ],
+    "IL1RN": [
+      "Immune-related pathway"
+    ],
+    "IL2RG": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "IL32": [
+      "Other pathway"
+    ],
+    "IL4R": [],
+    "IL6ST": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "IMPA2": [
+      "metabolic pathway"
+    ],
+    "INAVA": [
+      "signal pathway",
+      "Immune-related pathway"
+    ],
+    "IQGAP1": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway"
+    ],
+    "IRF1": [
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "IRF6": [
+      "Cell cycle and proliferation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "IRX3": [
+      "Gene expression regulation pathway"
+    ],
+    "ISG15": [
+      "Immune-related pathway"
+    ],
+    "ISG20": [
+      "metabolic pathway",
+      "Immune-related pathway"
+    ],
+    "ISLR": [],
+    "ISYNA1": [],
+    "ITGA3": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "ITGA5": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "ITGA6": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Gene expression regulation pathway"
+    ],
+    "ITGAV": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "ITGB1": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "ITGB2": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "ITGB4": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "ITGB5": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "ITM2B": [
+      "Cell growth and differentiation pathway"
+    ],
+    "ITM2C": [],
+    "ITPR3": [],
+    "JAG1": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Gene expression regulation pathway"
+    ],
+    "JAG2": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway"
+    ],
+    "JDP2": [
+      "Gene expression regulation pathway"
+    ],
+    "JPT1": [],
+    "JUN": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "JUNB": [
+      "Cell cycle and proliferation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "JUP": [
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Gene expression regulation pathway"
+    ],
+    "KANK2": [
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "KCNAB2": [],
+    "KCNK1": [],
+    "KCNMA1": [],
+    "KCNN4": [],
+    "KCTD15": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "KDELR3": [
+      "Cell transport and localization pathway"
+    ],
+    "KIAA1522": [],
+    "KIFC3": [
+      "Other pathway"
+    ],
+    "KIRREL1": [],
+    "KLF4": [
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "KLF5": [
+      "Cell cycle and proliferation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "KLF6": [
+      "Gene expression regulation pathway"
+    ],
+    "KLHL5": [],
+    "KLK10": [
+      "Cell transport and localization pathway"
+    ],
+    "KPNA2": [
+      "metabolic pathway"
+    ],
+    "KRT13": [],
+    "KRT14": [],
+    "KRT15": [],
+    "KRT16": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway"
+    ],
+    "KRT17": [],
+    "KRT18": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "KRT19": [],
+    "KRT5": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "KRT6A": [
+      "Cell cycle and proliferation pathway",
+      "Other pathway"
+    ],
+    "KRT6B": [
+      "Cell growth and differentiation pathway"
+    ],
+    "KRT7": [],
+    "KRT8": [],
+    "KRT80": [],
+    "KRT81": [],
+    "KRTCAP3": [],
+    "L1CAM": [
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "LAD1": [],
+    "LAMA3": [
+      "Cell growth and differentiation pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "LAMA5": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "LAMB1": [
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "LAMB3": [],
+    "LAMC1": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "LAMC2": [
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway"
+    ],
+    "LAPTM4B": [],
+    "LAPTM5": [
+      "signal pathway"
+    ],
+    "LARGE2": [
+      "Cell transport and localization pathway"
+    ],
+    "LARP6": [
+      "metabolic pathway"
+    ],
+    "LBH": [
+      "signal pathway",
+      "Gene expression regulation pathway"
+    ],
+    "LCN2": [
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "LCP1": [
+      "Cell transport and localization pathway"
+    ],
+    "LDHA": [
+      "Other pathway"
+    ],
+    "LDHB": [],
+    "LDLR": [
+      "metabolic pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "LDOC1": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "LEF1": [
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "LFNG": [],
+    "LGALS1": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "LGALS3": [
+      "Immune-related pathway"
+    ],
+    "LGALS3BP": [],
+    "LGMN": [
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "LHFPL6": [],
+    "LIF": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "LIMA1": [
+      "metabolic pathway",
+      "Cell transport and localization pathway"
+    ],
+    "LIMCH1": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "LIMD2": [],
+    "LITAF": [
+      "Gene expression regulation pathway"
+    ],
+    "LLGL1": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "LLGL2": [],
+    "LMCD1": [],
+    "LMNA": [
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "LMO4": [
+      "Cytoskeleton and cell motor pathway",
+      "Gene expression regulation pathway"
+    ],
+    "LMO7": [
+      "Cell transport and localization pathway",
+      "Gene expression regulation pathway"
+    ],
+    "LOX": [],
+    "LOXL1": [],
+    "LOXL2": [
+      "Cell transport and localization pathway"
+    ],
+    "LPXN": [
+      "Cell transport and localization pathway"
+    ],
+    "LRATD2": [],
+    "LRCH4": [
+      "Cell growth and differentiation pathway"
+    ],
+    "LRIG1": [],
+    "LRP1": [
+      "metabolic pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "LRP5": [
+      "metabolic pathway",
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "LRRC61": [],
+    "LSP1": [],
+    "LSR": [],
+    "LTBP1": [],
+    "LTBP2": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "LTBP4": [
+      "signal pathway",
+      "Cell growth and differentiation pathway"
+    ],
+    "LTBR": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "LTF": [
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "LUM": [
+      "Other pathway"
+    ],
+    "LY6D": [
+      "Cell growth and differentiation pathway"
+    ],
+    "LY6E": [],
+    "LYN": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "LYZ": [
+      "Immune-related pathway"
+    ],
+    "MACROH2A2": [],
+    "MAGEA3": [],
+    "MAGED1": [
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "MAGED2": [],
+    "MAGED4B": [],
+    "MAL": [
+      "Cell growth and differentiation pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "MAL2": [
+      "Cell growth and differentiation pathway"
+    ],
+    "MALL": [
+      "metabolic pathway",
+      "Cell growth and differentiation pathway"
+    ],
+    "MAOA": [],
+    "MAP1B": [
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "MARCKS": [
+      "Cell growth and differentiation pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "MARCKSL1": [
+      "Cell growth and differentiation pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "MARVELD1": [
+      "Cell growth and differentiation pathway"
+    ],
+    "MATN2": [
+      "Other pathway"
+    ],
+    "MBP": [
+      "Cell growth and differentiation pathway",
+      "Other pathway"
+    ],
+    "MCAM": [
+      "Cell transport and localization pathway"
+    ],
+    "MCM4": [],
+    "MCM7": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "MDFI": [],
+    "MDK": [
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway",
+      "Gene expression regulation pathway"
+    ],
+    "ME1": [],
+    "MELTF": [],
+    "MEST": [
+      "metabolic pathway"
+    ],
+    "MET": [
+      "signal pathway",
+      "Gene expression regulation pathway"
+    ],
+    "METRN": [],
+    "METRNL": [
+      "Immune-related pathway"
+    ],
+    "METTL7A": [
+      "Cell growth and differentiation pathway"
+    ],
+    "METTL7B": [],
+    "MFAP2": [],
+    "MFAP4": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "MFGE8": [],
+    "MGLL": [
+      "signal pathway",
+      "Immune-related pathway"
+    ],
+    "MGP": [],
+    "MGST1": [],
+    "MGST2": [],
+    "MICA": [
+      "Immune-related pathway"
+    ],
+    "MICAL2": [
+      "Cell growth and differentiation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "MICALL2": [],
+    "MIF": [
+      "Other pathway"
+    ],
+    "MLF1": [
+      "Gene expression regulation pathway"
+    ],
+    "MLLT11": [
+      "Gene expression regulation pathway"
+    ],
+    "MLPH": [
+      "Other pathway"
+    ],
+    "MME": [
+      "metabolic pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "MMP1": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "MMP11": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "MMP14": [
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "MMP2": [
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "MMP7": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "MMP9": [
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "MPP1": [],
+    "MPP2": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "MPP3": [],
+    "MPZL2": [],
+    "MRAS": [
+      "signal pathway"
+    ],
+    "MRC2": [
+      "Cell transport and localization pathway"
+    ],
+    "MS4A6A": [],
+    "MSLN": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "MSN": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "MSRB3": [],
+    "MST1R": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Cell transport and localization pathway"
+    ],
+    "MT1E": [
+      "Other pathway"
+    ],
+    "MT1F": [
+      "Other pathway"
+    ],
+    "MT1G": [
+      "Other pathway"
+    ],
+    "MT1X": [
+      "Other pathway"
+    ],
+    "MT2A": [
+      "Other pathway"
+    ],
+    "MTAP": [],
+    "MTHFD2": [],
+    "MTHFS": [],
+    "MTSS2": [
+      "Cell transport and localization pathway"
+    ],
+    "MTUS1": [
+      "Cell growth and differentiation pathway"
+    ],
+    "MUC1": [
+      "Gene expression regulation pathway"
+    ],
+    "MUC20": [],
+    "MVP": [
+      "signal pathway",
+      "Cell transport and localization pathway"
+    ],
+    "MX1": [
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "MXRA5": [],
+    "MXRA7": [],
+    "MXRA8": [],
+    "MYADM": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "MYBL2": [
+      "Gene expression regulation pathway"
+    ],
+    "MYC": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "MYEF2": [],
+    "MYH10": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "MYH11": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "MYH14": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "MYH9": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "MYL9": [],
+    "MYLK": [
+      "Cell transport and localization pathway"
+    ],
+    "MYO10": [],
+    "MYO15B": [],
+    "MYO1B": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "MYO1C": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Gene expression regulation pathway"
+    ],
+    "MYO1D": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "MYO1E": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "MYO5B": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "MYO6": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "MYOF": [
+      "Other pathway"
+    ],
+    "MZB1": [
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "NAMPT": [
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "NCEH1": [],
+    "NCKAP1": [
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "NCS1": [
+      "signal pathway",
+      "Cell growth and differentiation pathway"
+    ],
+    "NDRG1": [
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "NDRG2": [
+      "Other pathway"
+    ],
+    "NDUFA4L2": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "NECTIN2": [
+      "Disease-associated pathway"
+    ],
+    "NECTIN4": [],
+    "NEK6": [
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "NEO1": [
+      "Other pathway"
+    ],
+    "NETO2": [],
+    "NFE2L3": [
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "NFIX": [
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "NFKBIZ": [
+      "signal pathway",
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "NIBAN1": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "NIBAN2": [
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "NID1": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "NLRP1": [
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "NME4": [],
+    "NMU": [
+      "Other pathway"
+    ],
+    "NNMT": [],
+    "NOTCH3": [
+      "signal pathway",
+      "Other pathway"
+    ],
+    "NPAS2": [
+      "Cell growth and differentiation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "NPC2": [
+      "metabolic pathway"
+    ],
+    "NPDC1": [],
+    "NPNT": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "NQO1": [
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "NR2F2": [
+      "Cell growth and differentiation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "NR4A1": [
+      "Immune-related pathway",
+      "Gene expression regulation pathway"
+    ],
+    "NRP1": [
+      "Cell growth and differentiation pathway",
+      "Other pathway"
+    ],
+    "NRP2": [],
+    "NRSN2": [
+      "Cell growth and differentiation pathway"
+    ],
+    "NT5DC2": [],
+    "NT5E": [
+      "Cell transport and localization pathway"
+    ],
+    "NTN4": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "NTRK2": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Other pathway"
+    ],
+    "NUCB2": [
+      "signal pathway"
+    ],
+    "NUP210": [
+      "Cell transport and localization pathway"
+    ],
+    "NUPR1": [
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "NXN": [],
+    "OAF": [],
+    "OAS1": [
+      "metabolic pathway",
+      "Immune-related pathway"
+    ],
+    "OAT": [
+      "Other pathway"
+    ],
+    "OBSL1": [],
+    "OCIAD2": [
+      "Cell transport and localization pathway"
+    ],
+    "OCLN": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "ODC1": [],
+    "OLFM2": [
+      "Cell transport and localization pathway"
+    ],
+    "OLFML3": [],
+    "OPTN": [
+      "Immune-related pathway"
+    ],
+    "OSMR": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway"
+    ],
+    "OXCT1": [
+      "Cell growth and differentiation pathway"
+    ],
+    "P4HA2": [],
+    "PABPC1": [],
+    "PAK6": [
+      "signal pathway",
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "PALLD": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "PAM": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "PARP10": [
+      "Other pathway"
+    ],
+    "PARVA": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "PARVB": [],
+    "PAX8": [
+      "Cell growth and differentiation pathway",
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "PBX1": [
+      "Gene expression regulation pathway"
+    ],
+    "PCBD1": [],
+    "PCDH1": [
+      "Cell growth and differentiation pathway"
+    ],
+    "PCLAF": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "PCOLCE": [
+      "Cell transport and localization pathway"
+    ],
+    "PCP4": [],
+    "PCSK1N": [],
+    "PDCD4": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "PDGFC": [
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway"
+    ],
+    "PDIA4": [
+      "Cell transport and localization pathway"
+    ],
+    "PDK4": [],
+    "PDLIM1": [
+      "Cell growth and differentiation pathway"
+    ],
+    "PDLIM2": [
+      "Cell growth and differentiation pathway"
+    ],
+    "PDLIM3": [
+      "Cell growth and differentiation pathway"
+    ],
+    "PDLIM4": [
+      "Cell growth and differentiation pathway"
+    ],
+    "PDLIM7": [
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway"
+    ],
+    "PDPN": [
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "PDZK1IP1": [],
+    "PEA15": [
+      "signal pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "PEBP1": [],
+    "PEG10": [
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "PERP": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "PFKP": [],
+    "PFN2": [
+      "Cell transport and localization pathway"
+    ],
+    "PGD": [],
+    "PGGHG": [],
+    "PGK1": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "PHGDH": [],
+    "PHLDA1": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "PHLDA2": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "PHLDA3": [],
+    "PHLDB1": [],
+    "PHLDB2": [
+      "Cell transport and localization pathway"
+    ],
+    "PHYHD1": [],
+    "PI3": [
+      "Immune-related pathway"
+    ],
+    "PIGR": [],
+    "PIMREG": [],
+    "PIR": [
+      "Other pathway"
+    ],
+    "PITX1": [
+      "Cell growth and differentiation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "PKDCC": [
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway"
+    ],
+    "PKIG": [],
+    "PKP1": [
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "PKP2": [
+      "Cell growth and differentiation pathway"
+    ],
+    "PKP3": [],
+    "PLA2G2A": [
+      "Immune-related pathway"
+    ],
+    "PLAAT3": [],
+    "PLAAT4": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "PLAC8": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "PLAT": [
+      "Cell transport and localization pathway"
+    ],
+    "PLAU": [
+      "Cell transport and localization pathway"
+    ],
+    "PLAUR": [
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "PLBD1": [
+      "Cell transport and localization pathway"
+    ],
+    "PLCD3": [],
+    "PLEC": [
+      "Other pathway"
+    ],
+    "PLEK2": [],
+    "PLEKHB1": [
+      "Cell growth and differentiation pathway"
+    ],
+    "PLEKHG4": [
+      "Other pathway"
+    ],
+    "PLEKHO1": [],
+    "PLIN2": [],
+    "PLK2": [
+      "signal pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "PLOD1": [],
+    "PLOD2": [],
+    "PLP2": [
+      "signal pathway"
+    ],
+    "PLPP1": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "PLPP2": [],
+    "PLPP3": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Gene expression regulation pathway"
+    ],
+    "PLS3": [],
+    "PLSCR1": [
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "PLTP": [],
+    "PLVAP": [
+      "signal pathway"
+    ],
+    "PLXNB1": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "PLXNB2": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "PLXND1": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "PMAIP1": [
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "PMEPA1": [],
+    "PMP22": [],
+    "PODXL": [
+      "Cell transport and localization pathway"
+    ],
+    "PODXL2": [
+      "Cell transport and localization pathway"
+    ],
+    "POGLUT3": [],
+    "POLR2J2": [
+      "Other pathway"
+    ],
+    "PON2": [],
+    "POSTN": [
+      "Other pathway"
+    ],
+    "PPARG": [
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "PPDPF": [],
+    "PPFIBP1": [],
+    "PPIC": [],
+    "PPL": [
+      "Other pathway"
+    ],
+    "PPP1R13L": [
+      "Cell growth and differentiation pathway",
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "PPP1R1B": [],
+    "PRAME": [
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "PRC1": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "PRDX2": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "PROCR": [],
+    "PROM2": [
+      "signal pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "PRR15": [],
+    "PRR15L": [],
+    "PRRX1": [
+      "Gene expression regulation pathway"
+    ],
+    "PRSS22": [
+      "Cell transport and localization pathway"
+    ],
+    "PRSS8": [],
+    "PRTFDC1": [],
+    "PSAT1": [],
+    "PSCA": [],
+    "PSMB8": [],
+    "PSMB9": [],
+    "PTGDS": [],
+    "PTGES": [
+      "metabolic pathway",
+      "Immune-related pathway"
+    ],
+    "PTGFRN": [],
+    "PTGR1": [
+      "metabolic pathway"
+    ],
+    "PTK2": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "PTK2B": [
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "PTK7": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "PTMS": [
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "PTN": [
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway"
+    ],
+    "PTP4A1": [
+      "Cell transport and localization pathway"
+    ],
+    "PTPN6": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "PTPRF": [
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway"
+    ],
+    "PTPRK": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway"
+    ],
+    "PTPRM": [],
+    "PTPRS": [],
+    "PTTG1": [],
+    "PTX3": [
+      "Gene expression regulation pathway"
+    ],
+    "PVR": [],
+    "PXDN": [
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "PYCARD": [],
+    "PYCR1": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "PYGB": [],
+    "PYGL": [],
+    "QKI": [],
+    "QSOX1": [],
+    "RAB13": [
+      "Cell transport and localization pathway"
+    ],
+    "RAB17": [
+      "Other pathway"
+    ],
+    "RAB25": [
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway"
+    ],
+    "RAB31": [
+      "Other pathway"
+    ],
+    "RAB32": [
+      "Cell transport and localization pathway"
+    ],
+    "RAB34": [],
+    "RAC2": [
+      "signal pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "RAI14": [],
+    "RAMP1": [
+      "Cell transport and localization pathway"
+    ],
+    "RARRES1": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "RARRES2": [
+      "metabolic pathway",
+      "Immune-related pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "RASD1": [],
+    "RBFOX2": [
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway"
+    ],
+    "RBM47": [],
+    "RBP1": [
+      "metabolic pathway"
+    ],
+    "RBP4": [
+      "metabolic pathway",
+      "Cell growth and differentiation pathway",
+      "Other pathway"
+    ],
+    "RBPMS": [
+      "metabolic pathway",
+      "Cell transport and localization pathway"
+    ],
+    "RCAN1": [],
+    "RCN1": [],
+    "RCN3": [
+      "Cell transport and localization pathway"
+    ],
+    "RDX": [
+      "Other pathway"
+    ],
+    "REEP6": [],
+    "RFLNB": [],
+    "RFTN1": [],
+    "RGS1": [
+      "signal pathway"
+    ],
+    "RGS10": [
+      "signal pathway"
+    ],
+    "RGS2": [],
+    "RGS3": [
+      "signal pathway"
+    ],
+    "RGS5": [],
+    "RHBDF1": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "RHOB": [
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "RHOBTB3": [],
+    "RHOC": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "RHOD": [
+      "Cell transport and localization pathway"
+    ],
+    "RHOF": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "RIMKLB": [],
+    "RNASE1": [],
+    "RNASET2": [
+      "Immune-related pathway"
+    ],
+    "RND3": [
+      "signal pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "RNF130": [
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "ROBO1": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "RPL22L1": [],
+    "RPL39L": [],
+    "RPS4Y1": [],
+    "RRAS": [
+      "signal pathway"
+    ],
+    "RRAS2": [
+      "signal pathway"
+    ],
+    "RRM2": [],
+    "RTL8A": [],
+    "RTL8C": [],
+    "RUNX1": [
+      "Cell growth and differentiation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "S100A10": [
+      "signal pathway",
+      "Gene expression regulation pathway"
+    ],
+    "S100A11": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "S100A13": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway"
+    ],
+    "S100A16": [],
+    "S100A2": [
+      "Cell transport and localization pathway"
+    ],
+    "S100A4": [],
+    "S100A6": [
+      "Other pathway"
+    ],
+    "S100A7": [
+      "Cell transport and localization pathway"
+    ],
+    "S100A8": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "S100A9": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "S100B": [
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "S100P": [
+      "Cell transport and localization pathway"
+    ],
+    "SAA1": [
+      "Immune-related pathway",
+      "Other pathway"
+    ],
+    "SAA2": [],
+    "SAT1": [
+      "Cell transport and localization pathway"
+    ],
+    "SCARA3": [],
+    "SCD": [],
+    "SCD5": [],
+    "SCPEP1": [
+      "Cell transport and localization pathway"
+    ],
+    "SCRN1": [
+      "Cell transport and localization pathway"
+    ],
+    "SDC1": [
+      "Cell transport and localization pathway"
+    ],
+    "SDC2": [
+      "Cell transport and localization pathway"
+    ],
+    "SDC3": [
+      "Cell transport and localization pathway"
+    ],
+    "SDC4": [
+      "Cell transport and localization pathway"
+    ],
+    "SEC11C": [],
+    "SEL1L3": [],
+    "SELENBP1": [
+      "Cell transport and localization pathway"
+    ],
+    "SELENOM": [],
+    "SELENOP": [],
+    "SEMA3B": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "SEMA3C": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "SEMA3F": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "SEMA4B": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "SEMA7A": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "SERINC1": [
+      "metabolic pathway"
+    ],
+    "SERINC2": [],
+    "SERPINA1": [],
+    "SERPINA3": [
+      "Immune-related pathway",
+      "Other pathway"
+    ],
+    "SERPINB1": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "SERPINB5": [],
+    "SERPINB6": [],
+    "SERPINE1": [
+      "Cell transport and localization pathway"
+    ],
+    "SERPINE2": [
+      "Cell growth and differentiation pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "SERPINF1": [
+      "Other pathway"
+    ],
+    "SERPING1": [],
+    "SERPINH1": [],
+    "SEZ6L2": [],
+    "SFN": [],
+    "SFRP2": [
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "SFRP4": [
+      "Cell cycle and proliferation pathway",
+      "Other pathway"
+    ],
+    "SFXN3": [],
+    "SGCE": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "SGK1": [
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "SGK3": [
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway"
+    ],
+    "SH2D3A": [
+      "signal pathway"
+    ],
+    "SH3BGRL": [],
+    "SH3BP4": [
+      "Cell cycle and proliferation pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "SH3KBP1": [
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "SHISA4": [],
+    "SIGIRR": [],
+    "SIRPA": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "SLC12A7": [
+      "Other pathway"
+    ],
+    "SLC15A3": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway"
+    ],
+    "SLC16A3": [],
+    "SLC1A5": [
+      "Cell transport and localization pathway"
+    ],
+    "SLC22A17": [],
+    "SLC2A1": [
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway"
+    ],
+    "SLC2A3": [
+      "Cell transport and localization pathway"
+    ],
+    "SLC34A2": [],
+    "SLC38A1": [
+      "Cell transport and localization pathway"
+    ],
+    "SLC38A5": [
+      "Cell transport and localization pathway"
+    ],
+    "SLC39A4": [],
+    "SLC39A6": [],
+    "SLC40A1": [],
+    "SLC43A3": [],
+    "SLC44A2": [
+      "Cell transport and localization pathway"
+    ],
+    "SLC44A4": [],
+    "SLC4A4": [
+      "Cell transport and localization pathway"
+    ],
+    "SLC6A5": [
+      "Other pathway"
+    ],
+    "SLC6A8": [
+      "Other pathway"
+    ],
+    "SLC7A5": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "SLC7A8": [
+      "Cell transport and localization pathway"
+    ],
+    "SLC9A3R1": [
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "SLC9A3R2": [
+      "Cell transport and localization pathway"
+    ],
+    "SLCO4A1": [],
+    "SLFN11": [
+      "Immune-related pathway"
+    ],
+    "SLPI": [
+      "Immune-related pathway"
+    ],
+    "SMAD3": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "SMAGP": [],
+    "SMARCA1": [
+      "Gene expression regulation pathway"
+    ],
+    "SMOX": [],
+    "SNAI2": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway",
+      "Gene expression regulation pathway"
+    ],
+    "SNCA": [
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "SNCG": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "SNRPN": [],
+    "SNX7": [
+      "Cell transport and localization pathway"
+    ],
+    "SOCS2": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "SOCS3": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "SOD2": [
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "SOD3": [],
+    "SORBS2": [
+      "signal pathway"
+    ],
+    "SORBS3": [],
+    "SORD": [
+      "metabolic pathway"
+    ],
+    "SOX4": [
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Gene expression regulation pathway"
+    ],
+    "SOX9": [
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "SP100": [
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "SPARCL1": [],
+    "SPATS2L": [],
+    "SPDEF": [
+      "Gene expression regulation pathway"
+    ],
+    "SPEG": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "SPHK1": [
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "SPINK1": [],
+    "SPINT1": [
+      "Cell growth and differentiation pathway",
+      "Other pathway"
+    ],
+    "SPINT2": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "SPOCK1": [
+      "Cell growth and differentiation pathway"
+    ],
+    "SPOCK2": [
+      "Cell growth and differentiation pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "SPON2": [
+      "Immune-related pathway"
+    ],
+    "SPP1": [],
+    "SPRR1B": [],
+    "SPRY2": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "SPRY4": [
+      "signal pathway"
+    ],
+    "SPTBN2": [],
+    "SQOR": [],
+    "SRC": [
+      "signal pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "SRGN": [
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "SRPX": [],
+    "SRXN1": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "SSBP2": [
+      "Gene expression regulation pathway"
+    ],
+    "SSH3": [],
+    "ST14": [
+      "Cell transport and localization pathway"
+    ],
+    "ST3GAL4": [],
+    "ST6GAL1": [],
+    "ST6GALNAC2": [
+      "Cell transport and localization pathway"
+    ],
+    "STAP2": [],
+    "STARD10": [],
+    "STAT1": [
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "STAT6": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "STC2": [
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "STEAP1": [],
+    "STEAP3": [
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "STMN1": [],
+    "STMN3": [
+      "Cell growth and differentiation pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "STOM": [],
+    "STXBP2": [
+      "Immune-related pathway"
+    ],
+    "SULF1": [
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "SULF2": [],
+    "SULT1A1": [
+      "metabolic pathway"
+    ],
+    "SULT1C4": [],
+    "SVIL": [],
+    "SYNGR1": [
+      "Other pathway"
+    ],
+    "SYNGR2": [
+      "Other pathway"
+    ],
+    "SYTL1": [],
+    "SYTL2": [],
+    "TACC2": [],
+    "TACSTD2": [
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "TAGLN": [],
+    "TAGLN2": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "TAP1": [
+      "Cell transport and localization pathway"
+    ],
+    "TAP2": [],
+    "TCEA3": [],
+    "TCEAL3": [],
+    "TCEAL4": [],
+    "TCEAL8": [],
+    "TCEAL9": [],
+    "TCF7L1": [
+      "Gene expression regulation pathway"
+    ],
+    "TCF7L2": [
+      "Gene expression regulation pathway"
+    ],
+    "TCIM": [
+      "Cell stress and apoptosis pathway",
+      "Gene expression regulation pathway"
+    ],
+    "TCIRG1": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "TEAD1": [
+      "Cell transport and localization pathway",
+      "Gene expression regulation pathway"
+    ],
+    "TEAD2": [
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway",
+      "Gene expression regulation pathway"
+    ],
+    "TES": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "TESC": [
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "TFAP2A": [
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "TFF1": [
+      "Other pathway"
+    ],
+    "TFF3": [
+      "Other pathway"
+    ],
+    "TFPI": [],
+    "TFPI2": [],
+    "TFRC": [
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "TGFA": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway"
+    ],
+    "TGFB1": [
+      "metabolic pathway",
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "TGFB1I1": [
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Gene expression regulation pathway"
+    ],
+    "TGFB2": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "TGFBI": [
+      "Other pathway"
+    ],
+    "TGFBR2": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "TGIF1": [],
+    "TGM2": [
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "THBS1": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "THBS2": [],
+    "THY1": [
+      "signal pathway",
+      "Cell transport and localization pathway"
+    ],
+    "TIMP1": [
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "TIMP2": [],
+    "TIMP3": [
+      "Other pathway"
+    ],
+    "TINAGL1": [],
+    "TJP1": [
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "TJP2": [
+      "Cell transport and localization pathway"
+    ],
+    "TJP3": [],
+    "TK1": [],
+    "TLE1": [
+      "Other pathway"
+    ],
+    "TLE4": [],
+    "TM4SF1": [],
+    "TM7SF2": [],
+    "TMBIM1": [],
+    "TMC5": [],
+    "TMC6": [
+      "Cell transport and localization pathway"
+    ],
+    "TMED3": [
+      "Cell transport and localization pathway"
+    ],
+    "TMEM123": [],
+    "TMEM132A": [],
+    "TMEM176A": [],
+    "TMEM176B": [],
+    "TMEM45A": [],
+    "TMEM54": [],
+    "TMEM98": [],
+    "TMPRSS2": [
+      "Cell transport and localization pathway"
+    ],
+    "TMPRSS4": [],
+    "TMSB10": [
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "TMSB4X": [
+      "Immune-related pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "TNC": [
+      "Cell growth and differentiation pathway",
+      "Immune-related pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "TNFRSF10B": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "TNFRSF12A": [
+      "Cell stress and apoptosis pathway",
+      "Other pathway"
+    ],
+    "TNFRSF14": [
+      "signal pathway",
+      "Immune-related pathway"
+    ],
+    "TNFRSF1A": [
+      "metabolic pathway",
+      "signal pathway",
+      "Immune-related pathway",
+      "Gene expression regulation pathway"
+    ],
+    "TNFRSF21": [
+      "Cell growth and differentiation pathway",
+      "Cell stress and apoptosis pathway"
+    ],
+    "TNFSF10": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "TNNT1": [],
+    "TNS3": [],
+    "TNS4": [],
+    "TOM1L1": [
+      "Cell transport and localization pathway"
+    ],
+    "TOP2A": [],
+    "TP53I11": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "TP53I3": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "TPBG": [],
+    "TPD52": [
+      "Cell cycle and proliferation pathway"
+    ],
+    "TPD52L1": [],
+    "TPM1": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "TPM2": [
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway"
+    ],
+    "TPPP3": [],
+    "TPSAB1": [
+      "Cell transport and localization pathway"
+    ],
+    "TPX2": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "TRIB2": [],
+    "TRIB3": [
+      "Other pathway"
+    ],
+    "TRIM16": [
+      "Gene expression regulation pathway"
+    ],
+    "TRIM16L": [],
+    "TRIM29": [
+      "Immune-related pathway"
+    ],
+    "TRIM47": [
+      "Cell transport and localization pathway"
+    ],
+    "TRIO": [
+      "Other pathway"
+    ],
+    "TRIP6": [
+      "Cell transport and localization pathway"
+    ],
+    "TSC22D1": [
+      "Cell cycle and proliferation pathway",
+      "Cell stress and apoptosis pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "TSC22D3": [
+      "Gene expression regulation pathway"
+    ],
+    "TSKU": [
+      "metabolic pathway",
+      "Other pathway"
+    ],
+    "TSPAN1": [
+      "Cell transport and localization pathway"
+    ],
+    "TSPAN13": [],
+    "TSPAN15": [],
+    "TSPAN3": [],
+    "TSPAN4": [
+      "Cell transport and localization pathway"
+    ],
+    "TSPAN6": [],
+    "TSPAN7": [],
+    "TSPAN8": [],
+    "TSPO": [],
+    "TST": [],
+    "TSTD1": [],
+    "TTC39A": [],
+    "TTC7B": [],
+    "TTYH3": [
+      "Cell transport and localization pathway"
+    ],
+    "TUBA1A": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "TUBA1B": [],
+    "TUBA1C": [],
+    "TUBA4A": [],
+    "TUBB2A": [],
+    "TUBB2B": [],
+    "TUBB3": [
+      "Other pathway"
+    ],
+    "TUBB6": [],
+    "TUFT1": [
+      "Cell growth and differentiation pathway"
+    ],
+    "TUSC3": [
+      "Cell transport and localization pathway"
+    ],
+    "TXN": [],
+    "TXNDC5": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "TXNIP": [
+      "Cell cycle and proliferation pathway",
+      "Immune-related pathway"
+    ],
+    "TYMP": [],
+    "TYMS": [],
+    "TYROBP": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "UACA": [
+      "Immune-related pathway"
+    ],
+    "UBB": [
+      "Cell transport and localization pathway"
+    ],
+    "UBD": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "UBE2C": [
+      "Cell transport and localization pathway",
+      "Other pathway"
+    ],
+    "UBE2E2": [],
+    "UBE2L6": [
+      "Immune-related pathway",
+      "Other pathway"
+    ],
+    "UBE2S": [
+      "Other pathway"
+    ],
+    "UCHL1": [
+      "Cell transport and localization pathway"
+    ],
+    "UCP2": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "UNC13D": [],
+    "UPP1": [],
+    "USP41": [],
+    "VAMP5": [],
+    "VAMP8": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway"
+    ],
+    "VCAN": [
+      "Cell growth and differentiation pathway"
+    ],
+    "VCL": [
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ],
+    "VEGFA": [
+      "signal pathway",
+      "Cell growth and differentiation pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Cell stress and apoptosis pathway",
+      "Cytoskeleton and cell motor pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "VIM": [
+      "Other pathway"
+    ],
+    "VWA1": [],
+    "VWF": [
+      "signal pathway"
+    ],
+    "WARS1": [
+      "Cell cycle and proliferation pathway",
+      "Other pathway"
+    ],
+    "WFDC2": [
+      "Immune-related pathway",
+      "Cell transport and localization pathway"
+    ],
+    "WIPF1": [
+      "Cell transport and localization pathway"
+    ],
+    "WIPI1": [],
+    "WLS": [],
+    "WWC1": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Gene expression regulation pathway"
+    ],
+    "WWTR1": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Gene expression regulation pathway"
+    ],
+    "YAP1": [
+      "Cell transport and localization pathway",
+      "Other pathway",
+      "Gene expression regulation pathway"
+    ],
+    "YPEL3": [],
+    "ZBTB38": [
+      "Gene expression regulation pathway"
+    ],
+    "ZEB2": [
+      "Cell growth and differentiation pathway",
+      "Cell transport and localization pathway",
+      "Gene expression regulation pathway"
+    ],
+    "ZFP36": [
+      "Gene expression regulation pathway"
+    ],
+    "ZG16B": [
+      "Cell transport and localization pathway"
+    ],
+    "ZNF385A": [
+      "Cell stress and apoptosis pathway"
+    ],
+    "ZNF532": [],
+    "ZNF655": [
+      "Gene expression regulation pathway"
+    ],
+    "ZNF703": [
+      "signal pathway",
+      "Cell cycle and proliferation pathway",
+      "Cell transport and localization pathway",
+      "Gene expression regulation pathway"
+    ],
+    "ZNF83": [
+      "Gene expression regulation pathway"
+    ],
+    "ZSCAN18": [
+      "Gene expression regulation pathway"
+    ],
+    "ZYX": [
+      "signal pathway",
+      "Cell transport and localization pathway",
+      "Cytoskeleton and cell motor pathway"
+    ]
+  }
+}

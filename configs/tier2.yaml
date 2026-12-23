@@ -1,0 +1,27 @@
+# Tang 2 -- Cell-line Response (de cuong Muc 4.3, 5)
+node_dim: 128
+hidden_dim: 128
+latent_dim: 128
+threshold: 0.3           # DeepSADR Eq. 10 edge-selection threshold (ablate per drug)
+ar_encoder_layers: 2
+ar_decoder_sabs: 1
+dropout: 0.1
+
+node_init:
+  variant: "bridge_attention"   # bridge_attention | bridge_mean | bridge_random | from_scratch
+  freeze_bridge_output: true    # false = allow BRIDGE(.)/z_drug/z_target to keep updating (Muc 4.3 ablation)
+  tier1_checkpoint: "checkpoints/tier1.pt"
+  num_pathways: 20              # must match the ENRICH() pathway-cluster count used for this drug set
+
+train:
+  batch_size: 16
+  lr: 0.0005
+  weight_decay: 0.00001
+  epochs: 100
+  seed: 0
+  checkpoint_out: "checkpoints/tier2.pt"
+
+data:
+  csv_path: null   # DepMap-derived CSV (drug_smiles, response, gene_*); null => synthetic
+  synthetic_n: 128
+  synthetic_num_genes: 40

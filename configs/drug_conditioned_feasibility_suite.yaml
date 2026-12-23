@@ -1,0 +1,17 @@
+base_tier2_config: configs/drug_conditioned_mean_tier2.yaml
+base_tier3_config: configs/matched_collapse_tier3.yaml
+output_dir: checkpoints/drug_conditioned_feasibility
+ablation_seed: 20260822
+variants:
+  observed:
+    evidence_coverage: observed
+    evidence_mode: observed
+  zero:
+    evidence_coverage: observed
+    evidence_mode: zero
+  drug_shuffle:
+    evidence_coverage: observed
+    evidence_mode: drug_shuffle
+  pathway_shuffle:
+    evidence_coverage: observed
+    evidence_mode: pathway_shuffle

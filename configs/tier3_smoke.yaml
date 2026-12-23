@@ -1,0 +1,19 @@
+ar_decoder_sabs: 1
+ar_encoder_layers: 2
+data:
+  csv_path: null
+  synthetic_n: 8
+  synthetic_num_genes: 12
+dropout: 0.1
+eval:
+  bootstrap_n: 10000
+  compare_against_scores_csv: null
+tier2_checkpoint: checkpoints/tier2_smoke.pt
+train:
+  batch_size: 4
+  checkpoint_out: checkpoints/tier3_smoke.pt
+  epochs: 2
+  lr: 0.0001
+  n_seeds: 2
+  train_frac: 0.7
+  weight_decay: 1.0e-05

@@ -1,0 +1,42 @@
+# Shared Tier-1 pretraining checkpoint, reused by Kieu 2 (gop naive) and
+# Kieu 3 (cai tien) -- both need the SAME Tier-1 knowledge; only how they
+# pool it into BRIDGE(.) differs (mean vs attention). Kieu 1 (DeepSADR-goc)
+# does not use this at all.
+#
+# IMPORTANT CAVEAT: encoder_kind stays "hash" (not "hf") even for this
+# real-data run. MolFormer-XL/MolT5/ESM-2 are multi-GB downloads and running
+# real inference over 58,967 rows would need far more GPU time/memory than
+# is practical here. This means Tier-1 trains on REAL binding data (real
+# SMILES/text/HTA/protein/IC50) but with a structurally-derived embedding
+# stand-in, not the semantically-pretrained embeddings the paper uses --
+# results from this config test the ARCHITECTURE (does BRIDGE(.) help) on
+# real labels, not the full GRAM-DTI pretraining quality. Swap to "hf" once
+# GPU budget allows for a result that also reflects real encoder quality.
+encoder_kind: hash
+encoders_hf:
+  hta: laituan245/molt5-base
+  protein: facebook/esm2_t12_35M_UR50D
+  smiles: ibm/MoLFormer-XL-both-10pct
+  text: laituan245/molt5-base
+shared_dim: 128
+use_modality_dropout: true
+dropout:
+  decay: 0.9
+  dominance_mult: 1.5
+  history_len: 20
+  p_drop: 0.3
+loss_weights:
+  lambda1: 1.0
+  lambda2: 1.0
+  lambda3: 1.0
+gramian_temperature: 0.1
+data:
+  csv_path: data_real/tier1_training.csv   # 58,967 real quadruplets, see README "Real data sources found"
+  synthetic_n: 8
+train:
+  batch_size: 32
+  epochs: 3
+  lr: 0.0003
+  seed: 0
+  weight_decay: 1.0e-05
+  checkpoint_out: checkpoints/comparison/tier1_shared.pt

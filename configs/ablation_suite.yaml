@@ -1,0 +1,29 @@
+base_tier2_config: configs/full_v2_gated_tier2.yaml
+base_tier3_config: configs/full_v2_gated_tier3_30seeds.yaml
+output_dir: checkpoints/ablation_v3
+ablation_seed: 20260821
+
+variants:
+  no_binding:
+    tier2_config: configs/full_v1_baseline_tier2.yaml
+  observed:
+    evidence_coverage: observed
+    evidence_mode: observed
+  coverage_ones:
+    evidence_coverage: ones
+    evidence_mode: observed
+  coverage_shuffled:
+    evidence_coverage: shuffled
+    evidence_mode: observed
+  coverage_random:
+    evidence_coverage: random
+    evidence_mode: observed
+  evidence_zero:
+    evidence_coverage: observed
+    evidence_mode: zero
+  evidence_pathway_shuffle:
+    evidence_coverage: observed
+    evidence_mode: pathway_shuffle
+  evidence_gaussian_noise:
+    evidence_coverage: observed
+    evidence_mode: gaussian_noise

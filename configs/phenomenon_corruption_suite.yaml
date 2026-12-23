@@ -1,0 +1,53 @@
+base_tier2_config: configs/full_v2_gated_tier2.yaml
+base_tier3_config: configs/phenomenon_dev_tier3.yaml
+output_dir: checkpoints/phenomenon_corruption
+ablation_seed: 20260822
+
+variants:
+  observed:
+    evidence_coverage: observed
+    evidence_mode: observed
+  noise_025:
+    evidence_mode: gaussian_noise
+    evidence_severity: 0.25
+  noise_050:
+    evidence_mode: gaussian_noise
+    evidence_severity: 0.50
+  noise_075:
+    evidence_mode: gaussian_noise
+    evidence_severity: 0.75
+  noise_100:
+    evidence_mode: gaussian_noise
+    evidence_severity: 1.00
+  shuffle_025:
+    evidence_mode: pathway_shuffle
+    evidence_severity: 0.25
+  shuffle_050:
+    evidence_mode: pathway_shuffle
+    evidence_severity: 0.50
+  shuffle_075:
+    evidence_mode: pathway_shuffle
+    evidence_severity: 0.75
+  shuffle_100:
+    evidence_mode: pathway_shuffle
+    evidence_severity: 1.00
+  removal_025:
+    evidence_mode: dropout
+    evidence_severity: 0.25
+  removal_050:
+    evidence_mode: dropout
+    evidence_severity: 0.50
+  removal_075:
+    evidence_mode: dropout
+    evidence_severity: 0.75
+  removal_100:
+    evidence_mode: dropout
+    evidence_severity: 1.00
+  coverage_ones_050:
+    evidence_coverage: ones
+    coverage_severity: 0.50
+    evidence_mode: observed
+  coverage_ones_100:
+    evidence_coverage: ones
+    coverage_severity: 1.00
+    evidence_mode: observed

@@ -1,0 +1,17 @@
+base_tier3_config: configs/phenomenon_dev_tier3.yaml
+output_dir: checkpoints/heldout_drug
+targets:
+  - Fluorouracil
+  - Temozolomide
+  - Sorafenib
+  - Gemcitabine
+  - Cisplatin
+methods:
+  no_binding:
+    tier2_config: configs/full_v1_baseline_tier2.yaml
+  static_mean:
+    tier2_config: configs/full_v2_mean_tier2.yaml
+  attention:
+    tier2_config: configs/full_v2_attention_tier2.yaml
+  gated:
+    tier2_config: configs/full_v2_gated_tier2.yaml

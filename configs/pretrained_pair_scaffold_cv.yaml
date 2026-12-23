@@ -1,0 +1,46 @@
+n_folds: 4
+n_repeats: 8
+fold_seed: 20260822
+train_seed_start: 50
+ablation_seed: 20260822
+eval_frac: 0.2
+split_protocol: scaffold_group_cv
+scaffold_manifest: checkpoints/pretrained_pair_scaffold_cv/fold_manifest.json
+methods:
+  zero:
+    base_config: configs/pretrained_pair_mean_tier2.yaml
+    evidence_mode: zero
+  ood_abstention:
+    base_config: configs/pretrained_pair_ood_abstention.yaml
+    evidence_mode: observed
+  isolated_residual:
+    base_config: configs/pretrained_pair_scaffold_isolated_residual.yaml
+    evidence_mode: observed
+  unnormalized:
+    base_config: configs/pretrained_pair_mean_tier2.yaml
+    evidence_mode: observed
+  static:
+    base_config: configs/pretrained_pair_static_tier2.yaml
+    evidence_mode: observed
+  concat:
+    base_config: configs/pretrained_pair_concat_tier2.yaml
+    evidence_mode: observed
+  attention:
+    base_config: configs/pretrained_pair_attention_tier2.yaml
+    evidence_mode: observed
+  provenance:
+    base_config: configs/pretrained_pair_provenance_confidence.yaml
+    evidence_mode: observed
+  ctrl_fixed3:
+    base_config: configs/pretrained_pair_ctrl_fixed3.yaml
+    evidence_mode: observed
+  ctrl_fixed5:
+    base_config: configs/pretrained_pair_ctrl_fixed5.yaml
+    evidence_mode: observed
+  ctrl_fixed7:
+    base_config: configs/pretrained_pair_ctrl_fixed7.yaml
+    evidence_mode: observed
+  ctrl_random50:
+    base_config: configs/pretrained_pair_ctrl_random50.yaml
+    evidence_mode: observed
+output_dir: checkpoints/pretrained_pair_scaffold_cv/results

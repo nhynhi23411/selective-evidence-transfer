@@ -1,0 +1,19 @@
+ar_decoder_sabs: 1
+ar_encoder_layers: 2
+data:
+  csv_path: data_real/tier3_patient.csv   # 338 real (patient, drug) rows, 5 target drugs
+  synthetic_n: 24
+  synthetic_num_genes: 12
+dropout: 0.1
+eval:
+  bootstrap_n: 10000
+  compare_against_scores_csv: null
+tier2_checkpoint: checkpoints/comparison/kieu3_cai_tien_tier2.pt
+train:
+  batch_size: 8
+  checkpoint_out: checkpoints/comparison/kieu3_cai_tien_tier3.pt
+  epochs: 15
+  lr: 0.0001
+  n_seeds: 10
+  train_frac: 0.7
+  weight_decay: 1.0e-05

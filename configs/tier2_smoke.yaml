@@ -1,0 +1,23 @@
+ar_decoder_sabs: 1
+ar_encoder_layers: 2
+data:
+  csv_path: null
+  synthetic_n: 8
+  synthetic_num_genes: 12
+dropout: 0.1
+hidden_dim: 32
+latent_dim: 32
+node_dim: 32
+node_init:
+  freeze_bridge_output: true
+  num_pathways: 5
+  tier1_checkpoint: checkpoints/tier1_smoke.pt
+  variant: bridge_attention
+threshold: 0.3
+train:
+  batch_size: 4
+  checkpoint_out: checkpoints/tier2_smoke.pt
+  epochs: 2
+  lr: 0.0005
+  seed: 0
+  weight_decay: 1.0e-05

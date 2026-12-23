@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{3}{c}{Held-out-drug} & \multicolumn{3}{c}{Scaffold-disjoint}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Rule & Mean $U$ & Worst $U$ & Off & Mean $U$ & Worst $U$ & Off\\
+\midrule
+Train-max rule & +0.0066 & -0.0016 & 3/24 & +0.0038 & -0.0021 & 3/24\\
+Learned gate (no rule) & -0.0053 & -0.0756 & 0/24 & -0.0224 & -0.2099 & 0/24\\
+Fixed $\tau=3$ & -0.0017 & -0.0054 & 18/24 & -0.0013 & -0.0098 & 18/24\\
+Fixed $\tau=5$ & +0.0047 & -0.0072 & 9/24 & -0.0064 & -0.0544 & 9/24\\
+Fixed $\tau=7$ & +0.0072 & -0.0043 & 3/24 & +0.0037 & -0.0073 & 3/24\\
+Random rejection ($p=.5$) & +0.0052 & -0.0018 & 12/24 & +0.0038 & -0.0018 & 12/24\\
+\bottomrule
+\end{tabular}

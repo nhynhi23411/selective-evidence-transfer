@@ -1,0 +1,24 @@
+node_dim: 64
+hidden_dim: 64
+latent_dim: 64
+threshold: 0.3
+ar_encoder_layers: 1
+ar_decoder_sabs: 1
+dropout: 0.1
+node_init:
+  variant: from_scratch
+  freeze_bridge_output: true
+  tier1_checkpoint: null
+  num_pathways: 13
+train:
+  batch_size: 32
+  lr: 0.0005
+  weight_decay: 0.00001
+  epochs: 10
+  seed: 0
+  response_loss: bce
+  kl_weight: 0.001
+  checkpoint_out: checkpoints/full_v1/baseline_tier2.pt
+data:
+  csv_path: data_real/tier2_cell_line.csv
+  max_rows: null

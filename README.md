@@ -1,0 +1,152 @@
+# Selective Evidence Transfer
+
+Code and derived data for the paper *When Biological Evidence Misleads:
+Disentangling Support, Utility, and Negative Transfer in Drug Response
+Prediction*.
+
+The paper is a diagnostic study, not a new method. It audits whether adding
+external drug--protein binding evidence to a cell-line drug-response model
+helps or harms under drug-level distribution shift, and it argues that
+**evidence availability, support in the training data, and realized utility
+are three distinct quantities**, each needing its own per-drug test.
+
+## What this repository contains
+
+| Path | Contents |
+|---|---|
+| `b2bnet/` | Model package: encoders, evidence gate, support rule, response backbone |
+| `configs/` | YAML configs for every reported run |
+| `scripts/` | Dataset construction from public sources |
+| `tests/` | Unit tests, including synthetic end-to-end checks |
+| `paper_analysis/` | Scripts that turn saved runs into the paper's tables and figures |
+| `results/` | Saved per-drug and summary results (also copied into `paper_analysis/`, where the scripts read them) |
+| `tables/` | Generated LaTeX tables |
+| `data/derived/` | Small derived mappings (pathway clusters, gene-to-pathway, protein pool) |
+
+## What this repository does NOT contain, and why
+
+- **No patient-level data.** The study mentions a TCGA-linked patient resource.
+  Per-patient rows (barcodes, expression, response) are governed by the TCGA
+  data use agreement and are not redistributed here. The paper draws no
+  patient-level conclusion from that resource.
+- **No raw third-party datasets.** DepMap expression, the DeepSADR release and
+  BindingDB are public but large and separately licensed. Rebuild them with the
+  scripts in `scripts/` (see below).
+- **No trained checkpoints.** They exceed sensible repository size. Every run
+  can be reproduced from the configs.
+
+## Requirements
+
+```
+pip install -r requirements.txt
+```
+
+Core dependencies: PyTorch, Transformers (MolFormer-XL, ESM-2), RDKit,
+scikit-learn, pandas, PyYAML.
+
+## Reproducing the paper
+
+### Without retraining (works immediately)
+
+The saved per-drug results are in `paper_analysis/`, so the paper's tables can
+be regenerated with no GPU and no raw data:
+
+```bash
+cd paper_analysis
+python drug_table.py          # per-drug table: rule vs learned gate
+python harm_table.py          # harm counts H_delta
+python paired_vs_gate.py      # paired comparison
+python coverage_decisions.py  # coverage q(d) and admission decisions
+```
+
+These write LaTeX into `tables/`. Verified: `drug_table.py` reproduces the
+reported sorafenib row (-0.0756 / +0.0198 held-out, -0.2099 / +0.0001
+scaffold-disjoint).
+
+`threshold_controls.py` additionally needs the raw run directories and takes
+their parent as an argument:
+
+```bash
+python threshold_controls.py /path/to/checkpoints_parent
+```
+
+### Running the tests
+
+```bash
+python -m pytest tests/ -q
+```
+
+22 of 23 tests pass without any data. The one failure,
+`test_real_scaffold_manifest_reproduces_all_audited_folds`, needs
+`data_real/tier2_cell_line.csv`, which is not redistributed here (see above).
+
+### Full retraining
+
+Obtain the public source data first:
+
+- DepMap expression profiles
+- the DeepSADR cell-line release (response labels and pathway clusters)
+- BindingDB interaction records (for the frozen pair encoder)
+
+Then:
+
+```bash
+# 1. build the cell-line and binding tables from the public sources
+python scripts/build_real_tier2_csv.py
+python scripts/build_tier1_quadruplets.py
+
+# 2. pretrain the frozen drug-protein pair encoder on BindingDB IC50
+python cache_pretrained_embeddings.py
+python train_pretrained_pair_encoder.py
+
+# 3. precompute the frozen pathway evidence and coverage
+python precompute_pretrained_pair_evidence.py
+
+# 4. the cross-method comparison reported in the paper
+#    (4 folds x 3 repeats, train seeds 50-52)
+python run_tier2_cv_repeats.py --suite configs/pretrained_pair_cv_repeats.yaml
+
+#    scaffold-disjoint protocol
+python run_tier2_cv_repeats.py --suite configs/pretrained_pair_scaffold_cv.yaml
+
+#    held-out-drug suite across frozen architectures
+python run_shift_suite.py --suite configs/pretrained_pair_heldout_drug_suite.yaml
+
+#    inference-time corruption controls
+python run_ablation_suite.py --suite configs/ablation_suite.yaml
+```
+
+Each runner accepts `--device`, `--force` to recompute, and (where supported)
+`--smoke` for a fast pipeline check. Note that `run_comparison.py` is an older
+three-way architecture comparison on synthetic data and is **not** the
+evidence-fusion experiment reported in the paper.
+
+## Experimental setup, as reported
+
+- 13,282 response rows over 22 drugs; 8 drugs have mapped positive evidence.
+- Held-out-drug: four drug-disjoint folds, each testing two supported drugs.
+- Scaffold-disjoint: drugs grouped by Bemis--Murcko scaffold.
+- Cross-method tables use seeds 50--52; the zero-vs-rule comparison extends to
+  seeds 50--57.
+- Evidence construction: Morgan fingerprint (radius 2, 2048 bits), Tanimoto
+  similarity at least 0.9, IC50 below 1605 nM counted as positive, mapped onto
+  13 pathway clusters.
+
+The 1605 nM cutoff is the lower tertile of the BindingDB pretraining table and
+was inherited from its discretization; it is not a pharmacological standard.
+
+## Caveats worth reading before reusing this
+
+- The headline benefit of the support rule is **carried by a single drug**
+  (sorafenib). On the other seven supported drugs the rule and a learned gate
+  behave identically.
+- The mean gain **does not survive** extending from three seeds to eight.
+- The support rule is one-sided and is **not** an out-of-distribution detector.
+- Mahalanobis, energy-based OOD, MC-dropout/ensemble uncertainty, quality-aware
+  fusion and TUGDA were **not run**; the paper states this and makes no claim
+  relative to them.
+
+## License
+
+MIT, see `LICENSE`. This covers the code in this repository only, not the
+third-party datasets it consumes, which carry their own terms.

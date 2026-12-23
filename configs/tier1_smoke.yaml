@@ -1,0 +1,28 @@
+data:
+  csv_path: null
+  synthetic_n: 8
+dropout:
+  decay: 0.9
+  dominance_mult: 1.5
+  history_len: 20
+  p_drop: 0.3
+encoder_kind: hash
+encoders_hf:
+  hta: laituan245/molt5-base
+  protein: facebook/esm2_t12_35M_UR50D
+  smiles: ibm/MoLFormer-XL-both-10pct
+  text: laituan245/molt5-base
+gramian_temperature: 0.1
+loss_weights:
+  lambda1: 1.0
+  lambda2: 1.0
+  lambda3: 1.0
+shared_dim: 128
+train:
+  batch_size: 4
+  checkpoint_out: checkpoints/tier1_smoke.pt
+  epochs: 2
+  lr: 0.0003
+  seed: 0
+  weight_decay: 1.0e-05
+use_modality_dropout: true

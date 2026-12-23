@@ -1,0 +1,11 @@
+n_folds: 4
+n_repeats: 1
+fold_seed: 20260822
+train_seed_start: 50
+ablation_seed: 20260822
+eval_frac: 0.2
+methods:
+  adaptive_zero:
+    base_config: configs/pretrained_pair_adaptive_tier2.yaml
+    evidence_mode: zero
+output_dir: checkpoints/pretrained_pair_adaptive_dev

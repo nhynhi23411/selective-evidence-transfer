@@ -1,0 +1,17 @@
+base_tier2_config: configs/safe_residual_matched_tier2.yaml
+base_tier3_config: configs/matched_collapse_tier3.yaml
+output_dir: checkpoints/matched_collapse_audit
+ablation_seed: 20260822
+variants:
+  observed:
+    evidence_coverage: observed
+    evidence_mode: observed
+  observed_repeat:
+    evidence_coverage: observed
+    evidence_mode: observed
+  evidence_zero:
+    evidence_coverage: observed
+    evidence_mode: zero
+  pathway_shuffle:
+    evidence_coverage: observed
+    evidence_mode: pathway_shuffle

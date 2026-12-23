@@ -1,0 +1,20 @@
+tier2_checkpoint: checkpoints/full_v2/mean_tier2.pt
+ar_encoder_layers: 1
+ar_decoder_sabs: 1
+dropout: 0.1
+train:
+  batch_size: 16
+  lr: 0.0001
+  weight_decay: 1.0e-05
+  epochs: 20
+  train_frac: 0.7
+  n_seeds: 30
+  stratify_by_drug: true
+  response_loss: bce
+data:
+  csv_path: data_real/tier3_patient.csv
+  max_rows: null
+eval:
+  primary_metric: macro_auc
+  bootstrap_n: 10000
+  compare_against_scores_csv: null

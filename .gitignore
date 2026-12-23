@@ -1,0 +1,36 @@
+# caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# environments
+.venv/
+.venv-*/
+venv/
+env/
+
+# checkpoints and large artifacts
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# raw and patient data: never commit
+data/raw/
+data_real/
+*patient*.csv
+*tcga*.csv
+tier1_*.csv
+tier2_*.csv
+tier3_*.csv
+
+# local notes and advisor correspondence
+ADVISOR_*
+EMAIL_*
+*.docx
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,27 @@
+# Full real-data Tier-1 warm-start compatible with the 64-dim downstream runs.
+# This replaces the 2,048-example/1-epoch pilot checkpoint used by full_v1.
+encoder_kind: hash
+encoders_hf:
+  smiles: ibm/MoLFormer-XL-both-10pct
+  text: laituan245/molt5-base
+  hta: laituan245/molt5-base
+  protein: facebook/esm2_t12_35M_UR50D
+shared_dim: 64
+use_modality_dropout: true
+dropout:
+  history_len: 20
+  decay: 0.9
+  p_drop: 0.3
+  dominance_mult: 1.5
+loss_weights: {lambda1: 1.0, lambda2: 1.0, lambda3: 1.0}
+gramian_temperature: 0.1
+train:
+  batch_size: 64
+  epochs: 3
+  lr: 0.0003
+  seed: 0
+  weight_decay: 1.0e-05
+  checkpoint_out: checkpoints/full_v2/tier1_full_3ep.pt
+data:
+  csv_path: data_real/tier1_training.csv
+  max_rows: null

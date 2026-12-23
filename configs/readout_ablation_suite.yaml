@@ -1,0 +1,41 @@
+base_tier2_config: configs/readout_adaptive_tier2.yaml
+base_tier3_config: configs/matched_collapse_tier3.yaml
+output_dir: checkpoints/readout_ablation
+ablation_seed: 20260822
+variants:
+  adaptive_observed:
+    tier2_config: configs/readout_adaptive_tier2.yaml
+    evidence_coverage: observed
+    evidence_mode: observed
+  adaptive_zero:
+    tier2_config: configs/readout_adaptive_tier2.yaml
+    evidence_coverage: observed
+    evidence_mode: zero
+  adaptive_shuffle:
+    tier2_config: configs/readout_adaptive_tier2.yaml
+    evidence_coverage: observed
+    evidence_mode: pathway_shuffle
+  mean_observed:
+    tier2_config: configs/readout_mean_tier2.yaml
+    evidence_coverage: observed
+    evidence_mode: observed
+  mean_zero:
+    tier2_config: configs/readout_mean_tier2.yaml
+    evidence_coverage: observed
+    evidence_mode: zero
+  mean_shuffle:
+    tier2_config: configs/readout_mean_tier2.yaml
+    evidence_coverage: observed
+    evidence_mode: pathway_shuffle
+  concat_observed:
+    tier2_config: configs/readout_concat_tier2.yaml
+    evidence_coverage: observed
+    evidence_mode: observed
+  concat_zero:
+    tier2_config: configs/readout_concat_tier2.yaml
+    evidence_coverage: observed
+    evidence_mode: zero
+  concat_shuffle:
+    tier2_config: configs/readout_concat_tier2.yaml
+    evidence_coverage: observed
+    evidence_mode: pathway_shuffle
