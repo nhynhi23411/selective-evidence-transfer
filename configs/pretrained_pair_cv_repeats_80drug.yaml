@@ -1,0 +1,53 @@
+n_folds: 4
+n_repeats: 3
+fold_seed: 20260822
+train_seed_start: 50
+ablation_seed: 20260822
+eval_frac: 0.2
+methods:
+  adaptive_zero:
+    base_config: configs/pretrained_pair_adaptive_tier2_80drug.yaml
+    evidence_mode: zero
+  zero:
+    base_config: configs/pretrained_pair_mean_tier2_80drug.yaml
+    evidence_mode: zero
+  unnormalized:
+    base_config: configs/pretrained_pair_mean_tier2_80drug.yaml
+    evidence_mode: observed
+  ood_abstention:
+    base_config: configs/pretrained_pair_ood_abstention_80drug.yaml
+    evidence_mode: observed
+  static:
+    base_config: configs/pretrained_pair_static_tier2_80drug.yaml
+    evidence_mode: observed
+  concat:
+    base_config: configs/pretrained_pair_concat_tier2_80drug.yaml
+    evidence_mode: observed
+  attention:
+    base_config: configs/pretrained_pair_attention_tier2_80drug.yaml
+    evidence_mode: observed
+  corruption_calibrated:
+    base_config: configs/pretrained_pair_corruption_calibrated_80drug.yaml
+    evidence_mode: observed
+  provenance:
+    base_config: configs/pretrained_pair_provenance_confidence_80drug.yaml
+    evidence_mode: observed
+  provenance_unified:
+    base_config: configs/pretrained_pair_provenance_unified_80drug.yaml
+    evidence_mode: observed
+  selectivenet:
+    base_config: configs/pretrained_pair_selectivenet_80drug.yaml
+    evidence_mode: observed
+  ctrl_fixed3:
+    base_config: configs/pretrained_pair_ctrl_fixed3_80drug.yaml
+    evidence_mode: observed
+  ctrl_fixed5:
+    base_config: configs/pretrained_pair_ctrl_fixed5_80drug.yaml
+    evidence_mode: observed
+  ctrl_fixed7:
+    base_config: configs/pretrained_pair_ctrl_fixed7_80drug.yaml
+    evidence_mode: observed
+  ctrl_random50:
+    base_config: configs/pretrained_pair_ctrl_random50_80drug.yaml
+    evidence_mode: observed
+output_dir: checkpoints/pretrained_pair_cv_repeats_80drug

@@ -56,6 +56,11 @@ def scaffold(molecule):
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--output_dir", default="checkpoints/drug_conditioned_evidence_audit")
+    parser.add_argument("--tier2_csv", default="data_real/tier2_cell_line.csv",
+                        help="Tier-2 response table whose drugs define the audited cohort.")
+    parser.add_argument("--include_tier3", action="store_true", default=True)
+    parser.add_argument("--no_tier3", dest="include_tier3", action="store_false",
+                        help="Audit only the Tier-2 cohort (used for the 80-drug scale-up).")
     args = parser.parse_args()
     output = Path(args.output_dir)
     output.mkdir(parents=True, exist_ok=True)
@@ -65,11 +70,14 @@ def main() -> None:
         usecols=["smiles", "protein_id", "ic50_class"],
     )
     tier2 = pd.read_csv(
-        "data_real/tier2_cell_line.csv", usecols=["drug_name", "drug_smiles"]
+        args.tier2_csv, usecols=["drug_name", "drug_smiles"]
     ).drop_duplicates()
-    tier3 = pd.read_csv(
-        "data_real/tier3_patient.csv", usecols=["drug_name", "drug_smiles"]
-    ).drop_duplicates()
+    if args.include_tier3:
+        tier3 = pd.read_csv(
+            "data_real/tier3_patient.csv", usecols=["drug_name", "drug_smiles"]
+        ).drop_duplicates()
+    else:
+        tier3 = tier2.iloc[0:0]
     pool = json.loads(Path("data_real/bridge_protein_pool_real.json").read_text(encoding="utf-8"))
     protein_to_pathways = pool["protein_to_pathways"]
     cluster_names = pool["cluster_names"]
@@ -221,7 +229,13 @@ def main() -> None:
                     ),
                 })
 
-    coverage = pd.DataFrame(coverage_rows).sort_values(["in_tier3", "drug_name"], ascending=[False, True])
+    coverage = pd.DataFrame(coverage_rows)
+    # With --no_tier3 the Tier-3 cohort is empty, so the per-drug rows carry no
+    # in_tier3 flag; fall back to ordering by name alone.
+    if "in_tier3" in coverage.columns:
+        coverage = coverage.sort_values(["in_tier3", "drug_name"], ascending=[False, True])
+    else:
+        coverage = coverage.sort_values("drug_name")
     thresholds = pd.DataFrame(threshold_rows).sort_values(["drug_name", "threshold"])
     nearest = pd.DataFrame(nearest_rows).sort_values(["drug_name", "rank"])
     pathway = pd.DataFrame(pathway_rows).sort_values(["drug_name", "threshold", "pathway_index"])
@@ -233,7 +247,8 @@ def main() -> None:
         json.dumps(conditioned_map, indent=2, ensure_ascii=False), encoding="utf-8"
     )
 
-    tier3_coverage = coverage[coverage["in_tier3"]]
+    tier3_coverage = (coverage[coverage["in_tier3"]] if "in_tier3" in coverage.columns
+                      else coverage.iloc[0:0])
     lines = [
         "# Drug-conditioned evidence feasibility audit",
         "",

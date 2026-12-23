@@ -22,7 +22,8 @@ cv_results_volume = modal.Volume.from_name("b2bnet-cv-results", create_if_missin
 image = (
     modal.Image.debian_slim(python_version="3.11")
     .pip_install(
-        "torch", "transformers", "rdkit", "gseapy", "scikit-learn", "scipy", "numpy", "pandas", "PyYAML",
+        "torch", "transformers>=4.46", "rdkit", "gseapy", "scikit-learn", "scipy",
+        "numpy", "pandas", "PyYAML",
     )
     .add_local_dir(
         ".", remote_path="/root/b2bnet_code",
@@ -35,6 +36,23 @@ image = (
         ignore=[
             "data_real/dtiam_benchmarks",
             "data_real/tier1_binding_quadruplets.csv",
+            # LINCS signatures and the patient tables are not read by the
+            # Tier-2 cohort runs; keeping them out holds the 80-drug mount
+            # (tier2_cell_line_80drug.csv alone is 1.2GB) to something a
+            # home connection can actually upload.
+            # Rebuilt inside the container by scripts/build_tier2_80drug.py from
+            # cell_expression_matrix.csv + DC_response.csv (~17MB together), so
+            # the 1.2GB materialized table never crosses the wire.
+            "data_real/tier2_cell_line_80drug.csv",
+            # Stale 22-drug scaffold-CV payloads (43MB of results.json) are
+            # outputs, never inputs. The 22-drug table and tier1_training.csv
+            # stay in the mount: 39 other configs read the former, and the
+            # remote evidence audit reads the latter as its BindingDB source.
+            "checkpoints/pretrained_pair_scaffold_cv",
+            "data_real/lincs_signatures",
+            "data_real/tier3_patient.csv",
+            "data_real/tier3_patient_tcga_only.csv",
+            "data_real/tcga_patient_metadata.csv",
             "checkpoints/ablation_v3",
             "checkpoints/safe_residual_feasibility",
             "checkpoints/safe_residual_corrected",
@@ -563,7 +581,87 @@ def tier2_conditioned_eval(condition: str, smoke: bool = False,
 
 
 @app.function(
-    image=image, gpu="A10G", timeout=14400,
+    # 32 GiB: the 84-drug table is 1.27GB on disk, and Tier2Dataset holds one
+    # 1421-key dict per row, so loading 49,814 rows peaks near 7GB -- above the
+    # 8GiB default. Measured locally, not guessed.
+    image=image, gpu="A10G", timeout=14400, memory=32768,
+    volumes={"/root/cv-results": cv_results_volume,
+             "/root/.cache/huggingface": hf_cache},
+)
+def prepare_80drug(force: bool = False) -> dict:
+    """Build the 80-drug cohort's inputs once, for all CV jobs to share.
+
+    Three things cannot come from the local machine: the materialized response
+    table is 1.2GB of repeated expression vectors (rebuilt here from ~17MB of
+    inputs), and 33 of the 84 drugs need MolFormer-XL embeddings, whose remote
+    code requires transformers>=4.46 while the local environment has 4.43.
+    Results land in the cv-results volume so the 36 training jobs read them
+    instead of each recomputing them.
+    """
+    import subprocess
+    from pathlib import Path
+
+    cwd = Path("/root/b2bnet_code")
+    shared = Path("/root/cv-results/prepared_80drug")
+    shared.mkdir(parents=True, exist_ok=True)
+
+    table = cwd / "data_real/tier2_cell_line_80drug.csv"
+    cache = cwd / "checkpoints/pretrained_embedding_cache_80drug/embeddings.pt"
+    audit_dir = cwd / "checkpoints/drug_conditioned_evidence_audit_80drug"
+    audit_json = audit_dir / "drug_conditioned_positive_evidence.json"
+    evidence = cwd / "checkpoints/pretrained_pair_evidence_80drug/evidence.pt"
+
+    subprocess.run([
+        "python", "-u", "scripts/build_tier2_80drug.py",
+        "--scaleup", "paper_analysis/evidence_scaleup.csv",
+        # 1605 nM is the effective-IC50 tertile the evidence audit uses; with
+        # Tanimoto 0.9 it gives the 84-drug cohort the paper reports.
+        "--ic50-nm", "1605",
+    ], cwd=cwd, check=True)
+
+    if force or not cache.exists():
+        subprocess.run([
+            "python", "-u", "cache_pretrained_embeddings.py",
+            "--response_csv", "data_real/tier2_cell_line_80drug.csv",
+            "--output_dir", "checkpoints/pretrained_embedding_cache_80drug",
+            "--device", "cuda",
+        ], cwd=cwd, check=True)
+
+    if force or not audit_json.exists():
+        subprocess.run([
+            "python", "-u", "audit_drug_conditioned_evidence.py",
+            "--tier2_csv", "data_real/tier2_cell_line_80drug.csv",
+            "--no_tier3",
+            "--output_dir", "checkpoints/drug_conditioned_evidence_audit_80drug",
+        ], cwd=cwd, check=True)
+
+    if force or not evidence.exists():
+        evidence.parent.mkdir(parents=True, exist_ok=True)
+        subprocess.run([
+            "python", "-u", "precompute_pretrained_pair_evidence.py",
+            "--cache", "checkpoints/pretrained_embedding_cache_80drug/embeddings.pt",
+            "--audit", "checkpoints/drug_conditioned_evidence_audit_80drug/"
+                       "drug_conditioned_positive_evidence.json",
+            "--output", "checkpoints/pretrained_pair_evidence_80drug/evidence.pt",
+            "--device", "cuda",
+        ], cwd=cwd, check=True)
+
+    sizes = {}
+    for source in (table, cache, audit_json, evidence):
+        target = shared / source.relative_to(cwd)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(source.read_bytes())
+        sizes[str(source.relative_to(cwd))] = target.stat().st_size
+    cv_results_volume.commit()
+    for name, size in sizes.items():
+        print(f"[prepare-80drug] {name}: {size / 1e6:.1f} MB", flush=True)
+    return sizes
+
+
+@app.function(
+    # 32 GiB for the same reason as prepare_80drug; the 22-drug cohort fits in
+    # the default, but this function now serves both.
+    image=image, gpu="A10G", timeout=14400, memory=32768,
     volumes={"/root/cv-results": cv_results_volume},
 )
 def tier2_cv_repeats(
@@ -579,6 +677,23 @@ def tier2_cv_repeats(
     from pathlib import Path
 
     cwd = Path("/root/b2bnet_code")
+    # The 80-drug inputs (table, embedding cache, evidence tensors) are built
+    # once by prepare_80drug and shared through the cv-results volume; see the
+    # cv_repeats_80drug target. Link them in before training reads them.
+    if "80drug" in suite:
+        shared = Path("/root/cv-results/prepared_80drug")
+        for rel in ("data_real/tier2_cell_line_80drug.csv",
+                    "checkpoints/pretrained_embedding_cache_80drug/embeddings.pt",
+                    "checkpoints/pretrained_pair_evidence_80drug/evidence.pt",
+                    "checkpoints/drug_conditioned_evidence_audit_80drug/"
+                    "drug_conditioned_positive_evidence.json"):
+            source, target = shared / rel, cwd / rel
+            if not source.exists():
+                raise RuntimeError(
+                    f"missing prepared input {rel}; run prepare_80drug first")
+            target.parent.mkdir(parents=True, exist_ok=True)
+            if not target.exists():
+                target.write_bytes(source.read_bytes())
     subprocess.run([
         "python", "-u", "run_tier2_cv_repeats.py", "--suite", suite, "--method", method,
         "--fold", str(fold), "--device", "cuda", "--force",
@@ -959,6 +1074,44 @@ def main(target: str = "smoke_test"):
                 "method": method, "runs": combined[method],
             }, indent=2), encoding="utf-8")
         print(f"[modal] downloaded repeated CV results at {root.resolve()}")
+    elif target == "cv_repeats_80drug":
+        # The 80-drug audit: same repeated-CV protocol as the 22-drug cohort,
+        # run on data_real/tier2_cell_line_80drug.csv (47,599 response rows,
+        # 80 drugs that have pathway evidence at ic50<=1000nM / Tanimoto 0.9).
+        # Answers the reviewer complaint that the support rule's behaviour is
+        # an artifact of the reduced cohort.
+        import json
+        from pathlib import Path
+
+        suite = "configs/pretrained_pair_cv_repeats_80drug.yaml"
+        methods = ["zero", "adaptive_zero", "unnormalized", "ood_abstention",
+                   "static", "concat", "attention", "provenance", "selectivenet"]
+        jobs = [(method, fold) for method in methods for fold in range(4)]
+        # One container builds the cohort, embedding cache and evidence
+        # tensors; the training jobs then read them from the shared volume.
+        print("[modal] preparing 80-drug inputs (one container, ~1 GPU-hour)")
+        prepared = prepare_80drug.remote()
+        for name, size in prepared.items():
+            print(f"[modal]   {name}: {size / 1e6:.1f} MB")
+        print(f"[modal] launching {len(jobs)} jobs ({len(methods)} methods x 4 folds), "
+              f"3 seeds each, on the 80-drug cohort")
+        calls = [tier2_cv_repeats.spawn(method, fold, suite, "cv_repeats_80drug")
+                 for method, fold in jobs]
+        payloads = [call.get() for call in calls]
+        root = Path("checkpoints/pretrained_pair_cv_repeats_80drug")
+        combined = {method: [] for method in methods}
+        for (method, fold), payload in zip(jobs, payloads):
+            out = root / method
+            out.mkdir(parents=True, exist_ok=True)
+            (out / f"fold_{fold}.results.json").write_text(
+                json.dumps(payload, indent=2), encoding="utf-8"
+            )
+            combined[method].extend(payload["runs"])
+        for method in methods:
+            (root / method / "results.json").write_text(json.dumps({
+                "method": method, "runs": combined[method],
+            }, indent=2), encoding="utf-8")
+        print(f"[modal] downloaded 80-drug CV results at {root.resolve()}")
     elif target == "pretrained_pair_cv_repeats_provenance_unified":
         # Held-out-drug CV for the density-unified provenance mechanism
         # (PROVENANCE_CONFIDENCE_REPORT_2026-08-24.md's third variant: the

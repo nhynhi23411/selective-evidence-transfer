@@ -62,6 +62,10 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--output_dir", default="checkpoints/pretrained_embedding_cache")
     parser.add_argument("--max_drugs", type=int, default=None)
+    parser.add_argument("--response_csv", nargs="+",
+                        default=["data_real/tier2_cell_line.csv",
+                                 "data_real/tier3_patient.csv"],
+                        help="Response tables whose drugs must be embedded.")
     parser.add_argument("--max_proteins", type=int, default=None)
     parser.add_argument("--drug_model", default="ibm/MoLFormer-XL-both-10pct")
     parser.add_argument("--protein_model", default="facebook/esm2_t6_8M_UR50D")
@@ -81,7 +85,7 @@ def main() -> None:
     )
     drug_frame = frame[["smiles"]].drop_duplicates().copy()
     response_sources = []
-    for response_path in ("data_real/tier2_cell_line.csv", "data_real/tier3_patient.csv"):
+    for response_path in args.response_csv:
         path = Path(response_path)
         if not path.exists():
             continue

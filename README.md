@@ -150,3 +150,61 @@ was inherited from its discretization; it is not a pharmacological standard.
 
 MIT, see `LICENSE`. This covers the code in this repository only, not the
 third-party datasets it consumes, which carry their own terms.
+
+## The 84-drug scale-up
+
+The paper's cohort is 22 drugs, eight with pathway evidence. That cohort is the
+overlap of DeepSADR's cell-line and patient drug lists, not a limit of the
+evidence: at the paper's thresholds (effective IC50 < 1605 nM, Tanimoto >= 0.9)
+84 drugs in the 386-drug cell-line release carry evidence.
+
+`paper_analysis/support_rule_scale.py` re-evaluates the support rule over that
+larger cohort, using the same four drug-disjoint folds:
+
+```bash
+python paper_analysis/support_rule_scale.py
+```
+
+Two of the 84 drugs (ponatinib, staurosporine) are mapped to ten pathways, so
+every training split reaches tau = 10, no drug exceeds it, and the rule fires
+for all 84 test drugs instead of abstaining for any. The abstention the paper
+reports for sorafenib is a property of the 22-drug cohort, not of the rule.
+
+### Rebuilding the 84-drug response table
+
+The materialized table is ~1.3 GB (each cell line's 1421-gene expression vector
+repeats once per drug), so it is not in this repository. It is rebuilt from
+three smaller inputs:
+
+```bash
+python scripts/build_tier2_80drug.py --ic50-nm 1605
+```
+
+This needs:
+
+- `data_real/cell_expression_matrix.csv` -- 676 cell lines x 1421 genes, one row
+  per cell line. Not redistributed here: it is derived from DepMap 24Q4 Public
+  (`OmicsExpressionProteinCodingGenesTPMLogp1.csv`), whose terms are DepMap's.
+  Build it by deduplicating the cell-line rows of `data_real/tier2_cell_line.csv`,
+  or from the DepMap release directly as `scripts/build_real_tier2_csv.py` does.
+- `deepsadr_repo/data/Cell/DC_response.csv` and `drugs_Smiles.csv` from
+  DeepSADR. Note that `drugs_Smiles.csv` is `Name,iupac,Csmiles,Ismiles`:
+  column 1 is a chemical name, and the structures the pipeline keys on are in
+  `Csmiles`.
+- `paper_analysis/evidence_scaleup.csv`, included here, which lists per-drug
+  coverage at each threshold.
+
+### Training on it
+
+The 84-drug training runs are not reported in the paper. Running them needs a
+GPU: locally one fit takes hours, and MolFormer-XL's current remote code needs
+`transformers>=4.46`. `modal_app.py` has a `cv_repeats_80drug` target that
+prepares the cohort once and then runs nine methods x four folds x three seeds:
+
+```bash
+modal run modal_app.py --target cv_repeats_80drug
+```
+
+This is roughly 100 A10G-hours and is billed to whoever runs it. Nothing in the
+paper depends on its output; the support-rule result above is computed from the
+evidence audit alone.
