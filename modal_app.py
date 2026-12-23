@@ -611,13 +611,17 @@ def prepare_80drug(force: bool = False) -> dict:
     audit_json = audit_dir / "drug_conditioned_positive_evidence.json"
     evidence = cwd / "checkpoints/pretrained_pair_evidence_80drug/evidence.pt"
 
-    subprocess.run([
-        "python", "-u", "scripts/build_tier2_80drug.py",
-        "--scaleup", "paper_analysis/evidence_scaleup.csv",
-        # 1605 nM is the effective-IC50 tertile the evidence audit uses; with
-        # Tanimoto 0.9 it gives the 84-drug cohort the paper reports.
-        "--ic50-nm", "1605",
-    ], cwd=cwd, check=True)
+    if force or not table.exists():
+        subprocess.run([
+            "python", "-u", "scripts/build_tier2_80drug.py",
+            "--scaleup", "paper_analysis/evidence_scaleup.csv",
+            # 1605 nM is the effective-IC50 tertile the evidence audit uses;
+            # with Tanimoto 0.9 it gives the 84-drug cohort the paper reports.
+            "--ic50-nm", "1605",
+        ], cwd=cwd, check=True)
+    else:
+        print(f"[prepare-80drug] reusing mounted table ({table.stat().st_size / 1e6:.0f} MB)",
+              flush=True)
 
     if force or not cache.exists():
         subprocess.run([
@@ -1074,6 +1078,53 @@ def main(target: str = "smoke_test"):
                 "method": method, "runs": combined[method],
             }, indent=2), encoding="utf-8")
         print(f"[modal] downloaded repeated CV results at {root.resolve()}")
+    elif target.startswith("cv_repeats_80drug_batch"):
+        # Budget-sized slice of the 80-drug grid. One job (one method, one
+        # fold, three seeds) is ~2 A10G-hours, about $2.20, so eight jobs --
+        # two methods over four folds -- fit a $30 account with headroom.
+        # Usage: --target cv_repeats_80drug_batch1 .. batch5
+        import json
+        from pathlib import Path
+
+        batches = {
+            "1": ["zero", "unnormalized"],
+            "2": ["adaptive_zero", "ood_abstention"],
+            "3": ["static", "concat"],
+            "4": ["attention", "provenance"],
+            "5": ["selectivenet"],
+        }
+        key = target.replace("cv_repeats_80drug_batch", "") or "1"
+        if key not in batches:
+            raise SystemExit(f"unknown batch {key!r}; pick one of {sorted(batches)}")
+        methods = batches[key]
+        suite = "configs/pretrained_pair_cv_repeats_80drug.yaml"
+        jobs = [(method, fold) for method in methods for fold in range(4)]
+        print(f"[modal] batch {key}: {methods} -> {len(jobs)} jobs "
+              f"(~{len(jobs) * 2.0:.0f} A10G-hours, ~${len(jobs) * 2.2:.0f})")
+        print("[modal] preparing inputs (reuses mounted artifacts when present)")
+        prepared = prepare_80drug.remote()
+        for name, size in prepared.items():
+            print(f"[modal]   {name}: {size / 1e6:.1f} MB")
+        calls = [tier2_cv_repeats.spawn(method, fold, suite, "cv_repeats_80drug")
+                 for method, fold in jobs]
+        payloads = [call.get() for call in calls]
+        root = Path("checkpoints/pretrained_pair_cv_repeats_80drug")
+        for (method, fold), payload in zip(jobs, payloads):
+            out = root / method
+            out.mkdir(parents=True, exist_ok=True)
+            (out / f"fold_{fold}.results.json").write_text(
+                json.dumps(payload, indent=2), encoding="utf-8"
+            )
+        for method in methods:
+            runs = []
+            for fold in range(4):
+                path = root / method / f"fold_{fold}.results.json"
+                if path.exists():
+                    runs.extend(json.loads(path.read_text(encoding="utf-8"))["runs"])
+            (root / method / "results.json").write_text(json.dumps({
+                "method": method, "runs": runs,
+            }, indent=2), encoding="utf-8")
+        print(f"[modal] batch {key} done -> {root.resolve()}")
     elif target == "cv_repeats_80drug":
         # The 80-drug audit: same repeated-CV protocol as the 22-drug cohort,
         # run on data_real/tier2_cell_line_80drug.csv (47,599 response rows,
