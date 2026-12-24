@@ -208,3 +208,19 @@ modal run modal_app.py --target cv_repeats_80drug
 This is roughly 100 A10G-hours and is billed to whoever runs it. Nothing in the
 paper depends on its output; the support-rule result above is computed from the
 evidence audit alone.
+
+### Per-drug utility at 84-drug scale
+
+`results_80drug_summary/` holds the per-drug metrics from retraining the
+no-evidence control and ungated fusion on the 84-drug cohort (four folds,
+three seeds each). Per-sample predictions are dropped; everything the paper
+reports is recomputed from what is here:
+
+```bash
+python paper_analysis/utility_at_scale.py --root results_80drug_summary
+```
+
+Over the 81 drugs that carry evidence the mean utility is +0.0010 and the
+median -0.0006, but the range is -0.0409 to +0.1014: eight drugs lose more
+than .01 AUC, eight gain more, and 65 move less. Coverage does not predict
+which drugs are harmed (Spearman rho = -0.160, p = 0.153, n = 81).

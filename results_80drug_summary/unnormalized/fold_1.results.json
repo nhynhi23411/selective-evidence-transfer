@@ -1,0 +1,687 @@
+{
+ "method": "unnormalized",
+ "fold": 1,
+ "runs": [
+  {
+   "fold": 1,
+   "repeat": 0,
+   "train_seed": 50,
+   "metrics": {
+    "auc": 0.6088737788850194,
+    "aupr": 0.5985078229500905,
+    "bce": 0.6691731214523315,
+    "macro_auc": 0.6035666512303856,
+    "supported_macro_auc": 0.6034569631109956,
+    "unsupported_macro_auc": 0.6057604136181836,
+    "per_drug": {
+     "azd6094": {
+      "auc": 0.6057604136181836,
+      "aupr": 0.6276628216923241,
+      "n": 641,
+      "positives": 306,
+      "negatives": 335,
+      "evidence_supported": false,
+      "mean_gate": 0.0
+     },
+     "azd8055": {
+      "auc": 0.6325935464323588,
+      "aupr": 0.6485644736686387,
+      "n": 650,
+      "positives": 322,
+      "negatives": 328,
+      "evidence_supported": true,
+      "mean_gate": 0.307692289352417
+     },
+     "azd8186": {
+      "auc": 0.4861129136924075,
+      "aupr": 0.5588890772120259,
+      "n": 657,
+      "positives": 335,
+      "negatives": 322,
+      "evidence_supported": true,
+      "mean_gate": 0.307692289352417
+     },
+     "cudc-101": {
+      "auc": 0.6754489164086688,
+      "aupr": 0.7271413016631894,
+      "n": 623,
+      "positives": 323,
+      "negatives": 300,
+      "evidence_supported": true,
+      "mean_gate": 0.5384609699249268
+     },
+     "doramapimod": {
+      "auc": 0.5395021328814352,
+      "aupr": 0.5331993037027405,
+      "n": 641,
+      "positives": 314,
+      "negatives": 327,
+      "evidence_supported": true,
+      "mean_gate": 0.4615350067615509
+     },
+     "entinostat": {
+      "auc": 0.7017645023642025,
+      "aupr": 0.7247004952212898,
+      "n": 589,
+      "positives": 299,
+      "negatives": 290,
+      "evidence_supported": true,
+      "mean_gate": 0.07692218571901321
+     },
+     "entospletinib": {
+      "auc": 0.5490386816205082,
+      "aupr": 0.5850111086441315,
+      "n": 529,
+      "positives": 257,
+      "negatives": 272,
+      "evidence_supported": true,
+      "mean_gate": 0.4615379571914673
+     },
+     "gsk690693": {
+      "auc": 0.6428056791693155,
+      "aupr": 0.5751591422085118,
+      "n": 632,
+      "positives": 242,
+      "negatives": 390,
+      "evidence_supported": true,
+      "mean_gate": 0.615384042263031
+     },
+     "ic-87114": {
+      "auc": 0.5880226103783673,
+      "aupr": 0.5991713775950716,
+      "n": 634,
+      "positives": 269,
+      "negatives": 365,
+      "evidence_supported": true,
+      "mean_gate": 0.23076921701431274
+     },
+     "palbociclib": {
+      "auc": 0.6389229347764599,
+      "aupr": 0.6035064496617097,
+      "n": 655,
+      "positives": 293,
+      "negatives": 362,
+      "evidence_supported": true,
+      "mean_gate": 0.3846149146556854
+     },
+     "pd0325901": {
+      "auc": 0.5274560748869049,
+      "aupr": 0.46679379355542994,
+      "n": 662,
+      "positives": 299,
+      "negatives": 363,
+      "evidence_supported": true,
+      "mean_gate": 0.6153836846351624
+     },
+     "pemetrexed": {
+      "auc": 0.6795602472241973,
+      "aupr": 0.5912932838700481,
+      "n": 624,
+      "positives": 235,
+      "negatives": 389,
+      "evidence_supported": true,
+      "mean_gate": 0.07692301273345947
+     },
+     "pilaralisib": {
+      "auc": 0.6098798949449642,
+      "aupr": 0.624368754391275,
+      "n": 638,
+      "positives": 329,
+      "negatives": 309,
+      "evidence_supported": true,
+      "mean_gate": 0.3076923191547394
+     },
+     "ponatinib": {
+      "auc": 0.5123017810516484,
+      "aupr": 0.5142949581587251,
+      "n": 615,
+      "positives": 289,
+      "negatives": 326,
+      "evidence_supported": true,
+      "mean_gate": 0.7692302465438843
+     },
+     "saracatinib": {
+      "auc": 0.45501267248662347,
+      "aupr": 0.4299909503712965,
+      "n": 240,
+      "positives": 106,
+      "negatives": 134,
+      "evidence_supported": true,
+      "mean_gate": 0.5384612083435059
+     },
+     "seliciclib": {
+      "auc": 0.6212144155057542,
+      "aupr": 0.6519109950664217,
+      "n": 231,
+      "positives": 127,
+      "negatives": 104,
+      "evidence_supported": true,
+      "mean_gate": 0.3076913356781006
+     },
+     "tamoxifen": {
+      "auc": 0.677996254681648,
+      "aupr": 0.7663730511779807,
+      "n": 656,
+      "positives": 356,
+      "negatives": 300,
+      "evidence_supported": true,
+      "mean_gate": 0.07692302018404007
+     },
+     "torin 2": {
+      "auc": 0.656700579805273,
+      "aupr": 0.7219280471533572,
+      "n": 607,
+      "positives": 330,
+      "negatives": 277,
+      "evidence_supported": true,
+      "mean_gate": 0.38461536169052124
+     },
+     "trametinib": {
+      "auc": 0.5403928974015589,
+      "aupr": 0.4176111353398714,
+      "n": 654,
+      "positives": 271,
+      "negatives": 383,
+      "evidence_supported": true,
+      "mean_gate": 0.5384606122970581
+     },
+     "vorinostat": {
+      "auc": 0.7491363151898269,
+      "aupr": 0.7858396484431398,
+      "n": 663,
+      "positives": 299,
+      "negatives": 364,
+      "evidence_supported": true,
+      "mean_gate": 0.15384608507156372
+     },
+     "zm447439": {
+      "auc": 0.5852762113177903,
+      "aupr": 0.604127646138114,
+      "n": 654,
+      "positives": 327,
+      "negatives": 327,
+      "evidence_supported": true,
+      "mean_gate": 0.1538459211587906
+     }
+    },
+    "heldout_drugs": [
+     "azd6094",
+     "azd8055",
+     "azd8186",
+     "cudc-101",
+     "doramapimod",
+     "entinostat",
+     "entospletinib",
+     "gsk690693",
+     "ic-87114",
+     "palbociclib",
+     "pd0325901",
+     "pemetrexed",
+     "pilaralisib",
+     "ponatinib",
+     "saracatinib",
+     "seliciclib",
+     "tamoxifen",
+     "torin 2",
+     "trametinib",
+     "vorinostat",
+     "zm447439"
+    ]
+   }
+  },
+  {
+   "fold": 1,
+   "repeat": 1,
+   "train_seed": 51,
+   "metrics": {
+    "auc": 0.5954254079254079,
+    "aupr": 0.59112662920201,
+    "bce": 0.678048849105835,
+    "macro_auc": 0.5946426172813594,
+    "supported_macro_auc": 0.5934606909802727,
+    "unsupported_macro_auc": 0.6182811433030925,
+    "per_drug": {
+     "azd6094": {
+      "auc": 0.6182811433030925,
+      "aupr": 0.6304844687494195,
+      "n": 641,
+      "positives": 306,
+      "negatives": 335,
+      "evidence_supported": false,
+      "mean_gate": 0.0
+     },
+     "azd8055": {
+      "auc": 0.6324325859718225,
+      "aupr": 0.6428564323246726,
+      "n": 650,
+      "positives": 322,
+      "negatives": 328,
+      "evidence_supported": true,
+      "mean_gate": 0.023686883971095085
+     },
+     "azd8186": {
+      "auc": 0.4826457773245574,
+      "aupr": 0.5551957768379095,
+      "n": 657,
+      "positives": 335,
+      "negatives": 322,
+      "evidence_supported": true,
+      "mean_gate": 0.031030671671032906
+     },
+     "cudc-101": {
+      "auc": 0.6774613003095975,
+      "aupr": 0.7261694865839619,
+      "n": 623,
+      "positives": 323,
+      "negatives": 300,
+      "evidence_supported": true,
+      "mean_gate": 0.05083782970905304
+     },
+     "doramapimod": {
+      "auc": 0.5415765792087887,
+      "aupr": 0.5375686175529037,
+      "n": 641,
+      "positives": 314,
+      "negatives": 327,
+      "evidence_supported": true,
+      "mean_gate": 0.03222515434026718
+     },
+     "entinostat": {
+      "auc": 0.7031599584822972,
+      "aupr": 0.7306129106233108,
+      "n": 589,
+      "positives": 299,
+      "negatives": 290,
+      "evidence_supported": true,
+      "mean_gate": 0.010092487558722496
+     },
+     "entospletinib": {
+      "auc": 0.5512273975738156,
+      "aupr": 0.5852652343205709,
+      "n": 529,
+      "positives": 257,
+      "negatives": 272,
+      "evidence_supported": true,
+      "mean_gate": 0.04743451252579689
+     },
+     "gsk690693": {
+      "auc": 0.6415236278872642,
+      "aupr": 0.5819888234482502,
+      "n": 632,
+      "positives": 242,
+      "negatives": 390,
+      "evidence_supported": true,
+      "mean_gate": 0.03832147642970085
+     },
+     "ic-87114": {
+      "auc": 0.5871467128380099,
+      "aupr": 0.595903276960832,
+      "n": 634,
+      "positives": 269,
+      "negatives": 365,
+      "evidence_supported": true,
+      "mean_gate": 0.03243555128574371
+     },
+     "palbociclib": {
+      "auc": 0.6365234853770294,
+      "aupr": 0.5851731192735687,
+      "n": 655,
+      "positives": 293,
+      "negatives": 362,
+      "evidence_supported": true,
+      "mean_gate": 0.03039451129734516
+     },
+     "pd0325901": {
+      "auc": 0.5138063517510157,
+      "aupr": 0.44574801666135766,
+      "n": 662,
+      "positives": 299,
+      "negatives": 363,
+      "evidence_supported": true,
+      "mean_gate": 0.01845678500831127
+     },
+     "pemetrexed": {
+      "auc": 0.6812120549144014,
+      "aupr": 0.6002001290342733,
+      "n": 624,
+      "positives": 235,
+      "negatives": 389,
+      "evidence_supported": true,
+      "mean_gate": 0.007326765451580286
+     },
+     "pilaralisib": {
+      "auc": 0.5742910260571901,
+      "aupr": 0.6111942516731503,
+      "n": 638,
+      "positives": 329,
+      "negatives": 309,
+      "evidence_supported": true,
+      "mean_gate": 0.05195622518658638
+     },
+     "ponatinib": {
+      "auc": 0.517343494597406,
+      "aupr": 0.5227000039704903,
+      "n": 615,
+      "positives": 289,
+      "negatives": 326,
+      "evidence_supported": true,
+      "mean_gate": 0.11423716694116592
+     },
+     "saracatinib": {
+      "auc": 0.4633905941988173,
+      "aupr": 0.4291156978946008,
+      "n": 240,
+      "positives": 106,
+      "negatives": 134,
+      "evidence_supported": true,
+      "mean_gate": 0.15432512760162354
+     },
+     "seliciclib": {
+      "auc": 0.6256814052089644,
+      "aupr": 0.6598001028050653,
+      "n": 231,
+      "positives": 127,
+      "negatives": 104,
+      "evidence_supported": true,
+      "mean_gate": 0.031574394553899765
+     },
+     "tamoxifen": {
+      "auc": 0.6552059925093633,
+      "aupr": 0.74490186629142,
+      "n": 656,
+      "positives": 356,
+      "negatives": 300,
+      "evidence_supported": true,
+      "mean_gate": 0.001692481804639101
+     },
+     "torin 2": {
+      "auc": 0.6583743572913248,
+      "aupr": 0.7219209377609531,
+      "n": 607,
+      "positives": 330,
+      "negatives": 277,
+      "evidence_supported": true,
+      "mean_gate": 0.0449671633541584
+     },
+     "trametinib": {
+      "auc": 0.42059676471438345,
+      "aupr": 0.35242560183847027,
+      "n": 654,
+      "positives": 271,
+      "negatives": 383,
+      "evidence_supported": true,
+      "mean_gate": 0.029780084267258644
+     },
+     "vorinostat": {
+      "auc": 0.7016060862214708,
+      "aupr": 0.7479412150006844,
+      "n": 663,
+      "positives": 299,
+      "negatives": 364,
+      "evidence_supported": true,
+      "mean_gate": 0.007614797912538052
+     },
+     "zm447439": {
+      "auc": 0.6040082671679339,
+      "aupr": 0.6133985987140723,
+      "n": 654,
+      "positives": 327,
+      "negatives": 327,
+      "evidence_supported": true,
+      "mean_gate": 0.008943400345742702
+     }
+    },
+    "heldout_drugs": [
+     "azd6094",
+     "azd8055",
+     "azd8186",
+     "cudc-101",
+     "doramapimod",
+     "entinostat",
+     "entospletinib",
+     "gsk690693",
+     "ic-87114",
+     "palbociclib",
+     "pd0325901",
+     "pemetrexed",
+     "pilaralisib",
+     "ponatinib",
+     "saracatinib",
+     "seliciclib",
+     "tamoxifen",
+     "torin 2",
+     "trametinib",
+     "vorinostat",
+     "zm447439"
+    ]
+   }
+  },
+  {
+   "fold": 1,
+   "repeat": 2,
+   "train_seed": 52,
+   "metrics": {
+    "auc": 0.5955816788929722,
+    "aupr": 0.593050408255453,
+    "bce": 0.681149423122406,
+    "macro_auc": 0.6029610778342589,
+    "supported_macro_auc": 0.6022458013191823,
+    "unsupported_macro_auc": 0.6172666081357916,
+    "per_drug": {
+     "azd6094": {
+      "auc": 0.6172666081357916,
+      "aupr": 0.6371372911044931,
+      "n": 641,
+      "positives": 306,
+      "negatives": 335,
+      "evidence_supported": false,
+      "mean_gate": 0.0
+     },
+     "azd8055": {
+      "auc": 0.63533934252386,
+      "aupr": 0.6449436655017244,
+      "n": 650,
+      "positives": 322,
+      "negatives": 328,
+      "evidence_supported": true,
+      "mean_gate": 0.03424021229147911
+     },
+     "azd8186": {
+      "auc": 0.48151478631686284,
+      "aupr": 0.5580909338440174,
+      "n": 657,
+      "positives": 335,
+      "negatives": 322,
+      "evidence_supported": true,
+      "mean_gate": 0.059976354241371155
+     },
+     "cudc-101": {
+      "auc": 0.6745304437564499,
+      "aupr": 0.7262044832659422,
+      "n": 623,
+      "positives": 323,
+      "negatives": 300,
+      "evidence_supported": true,
+      "mean_gate": 0.06716141104698181
+     },
+     "doramapimod": {
+      "auc": 0.5399793529285728,
+      "aupr": 0.5326357516853292,
+      "n": 641,
+      "positives": 314,
+      "negatives": 327,
+      "evidence_supported": true,
+      "mean_gate": 0.04117091745138168
+     },
+     "entinostat": {
+      "auc": 0.702837043016953,
+      "aupr": 0.7256654019687945,
+      "n": 589,
+      "positives": 299,
+      "negatives": 290,
+      "evidence_supported": true,
+      "mean_gate": 0.003914264962077141
+     },
+     "entospletinib": {
+      "auc": 0.5494821469443809,
+      "aupr": 0.5828822911921053,
+      "n": 529,
+      "positives": 257,
+      "negatives": 272,
+      "evidence_supported": true,
+      "mean_gate": 0.06329571455717087
+     },
+     "gsk690693": {
+      "auc": 0.6392773892773893,
+      "aupr": 0.5767586822710957,
+      "n": 632,
+      "positives": 242,
+      "negatives": 390,
+      "evidence_supported": true,
+      "mean_gate": 0.0606306754052639
+     },
+     "ic-87114": {
+      "auc": 0.5872791159545756,
+      "aupr": 0.594467239122958,
+      "n": 634,
+      "positives": 269,
+      "negatives": 365,
+      "evidence_supported": true,
+      "mean_gate": 0.04921615123748779
+     },
+     "palbociclib": {
+      "auc": 0.6364244904116304,
+      "aupr": 0.5909594835699454,
+      "n": 655,
+      "positives": 293,
+      "negatives": 362,
+      "evidence_supported": true,
+      "mean_gate": 0.04145505651831627
+     },
+     "pd0325901": {
+      "auc": 0.5283589927858703,
+      "aupr": 0.4630396107563074,
+      "n": 662,
+      "positives": 299,
+      "negatives": 363,
+      "evidence_supported": true,
+      "mean_gate": 0.04619745910167694
+     },
+     "pemetrexed": {
+      "auc": 0.6812448722857298,
+      "aupr": 0.6005631032037305,
+      "n": 624,
+      "positives": 235,
+      "negatives": 389,
+      "evidence_supported": true,
+      "mean_gate": 0.010723072104156017
+     },
+     "pilaralisib": {
+      "auc": 0.6048533852706544,
+      "aupr": 0.6211391512858959,
+      "n": 638,
+      "positives": 329,
+      "negatives": 309,
+      "evidence_supported": true,
+      "mean_gate": 0.07055827230215073
+     },
+     "ponatinib": {
+      "auc": 0.5213025664975481,
+      "aupr": 0.521340226019704,
+      "n": 615,
+      "positives": 289,
+      "negatives": 326,
+      "evidence_supported": true,
+      "mean_gate": 0.13985459506511688
+     },
+     "saracatinib": {
+      "auc": 0.46860039425513944,
+      "aupr": 0.4247726796714141,
+      "n": 240,
+      "positives": 106,
+      "negatives": 134,
+      "evidence_supported": true,
+      "mean_gate": 0.1580434888601303
+     },
+     "seliciclib": {
+      "auc": 0.6321168988491824,
+      "aupr": 0.6679106410953523,
+      "n": 231,
+      "positives": 127,
+      "negatives": 104,
+      "evidence_supported": true,
+      "mean_gate": 0.04078633710741997
+     },
+     "tamoxifen": {
+      "auc": 0.697696629213483,
+      "aupr": 0.7741900314327193,
+      "n": 656,
+      "positives": 356,
+      "negatives": 300,
+      "evidence_supported": true,
+      "mean_gate": 0.004309084732085466
+     },
+     "torin 2": {
+      "auc": 0.6547642489880756,
+      "aupr": 0.7190566122286146,
+      "n": 607,
+      "positives": 330,
+      "negatives": 277,
+      "evidence_supported": true,
+      "mean_gate": 0.06097697466611862
+     },
+     "trametinib": {
+      "auc": 0.42436387810353293,
+      "aupr": 0.3690266344742408,
+      "n": 654,
+      "positives": 271,
+      "negatives": 383,
+      "evidence_supported": true,
+      "mean_gate": 0.04512618109583855
+     },
+     "vorinostat": {
+      "auc": 0.7916498217501562,
+      "aupr": 0.8021506565721741,
+      "n": 663,
+      "positives": 299,
+      "negatives": 364,
+      "evidence_supported": true,
+      "mean_gate": 0.012817253358662128
+     },
+     "zm447439": {
+      "auc": 0.5933002272535981,
+      "aupr": 0.6058067585436414,
+      "n": 654,
+      "positives": 327,
+      "negatives": 327,
+      "evidence_supported": true,
+      "mean_gate": 0.013125672936439514
+     }
+    },
+    "heldout_drugs": [
+     "azd6094",
+     "azd8055",
+     "azd8186",
+     "cudc-101",
+     "doramapimod",
+     "entinostat",
+     "entospletinib",
+     "gsk690693",
+     "ic-87114",
+     "palbociclib",
+     "pd0325901",
+     "pemetrexed",
+     "pilaralisib",
+     "ponatinib",
+     "saracatinib",
+     "seliciclib",
+     "tamoxifen",
+     "torin 2",
+     "trametinib",
+     "vorinostat",
+     "zm447439"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,657 @@
+{
+ "method": "zero",
+ "fold": 3,
+ "runs": [
+  {
+   "fold": 3,
+   "repeat": 0,
+   "train_seed": 50,
+   "metrics": {
+    "auc": 0.5928039742893116,
+    "aupr": 0.5863562554501611,
+    "bce": 0.670387864112854,
+    "macro_auc": 0.6045548478812787,
+    "supported_macro_auc": 0.6045548478812787,
+    "unsupported_macro_auc": NaN,
+    "per_drug": {
+     "afatinib": {
+      "auc": 0.5239899968982631,
+      "aupr": 0.4034883152327588,
+      "n": 664,
+      "positives": 248,
+      "negatives": 416,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "alectinib": {
+      "auc": 0.6487216817770718,
+      "aupr": 0.5366564576605635,
+      "n": 633,
+      "positives": 219,
+      "negatives": 414,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "at13148": {
+      "auc": 0.6361141753998897,
+      "aupr": 0.714108062864965,
+      "n": 541,
+      "positives": 296,
+      "negatives": 245,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "azd3759": {
+      "auc": 0.5963072475195479,
+      "aupr": 0.6135575539499136,
+      "n": 552,
+      "positives": 267,
+      "negatives": 285,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "azd8835": {
+      "auc": 0.48774268097102275,
+      "aupr": 0.5007066719223452,
+      "n": 634,
+      "positives": 307,
+      "negatives": 327,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "belinostat": {
+      "auc": 0.6678381822042897,
+      "aupr": 0.7184607600427796,
+      "n": 617,
+      "positives": 340,
+      "negatives": 277,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "buparlisib": {
+      "auc": 0.6541720291720291,
+      "aupr": 0.7064137851237667,
+      "n": 547,
+      "positives": 288,
+      "negatives": 259,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "capivasertib": {
+      "auc": 0.5717289764908812,
+      "aupr": 0.5445580313666004,
+      "n": 645,
+      "positives": 294,
+      "negatives": 351,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "flavopiridol": {
+      "auc": 0.6599005379072365,
+      "aupr": 0.7040229469322677,
+      "n": 629,
+      "positives": 334,
+      "negatives": 295,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "ibrutinib": {
+      "auc": 0.5918938317537975,
+      "aupr": 0.5858837622514819,
+      "n": 526,
+      "positives": 233,
+      "negatives": 293,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "idelalisib": {
+      "auc": 0.5779979879275654,
+      "aupr": 0.574069202439832,
+      "n": 635,
+      "positives": 280,
+      "negatives": 355,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "mitoxantrone": {
+      "auc": 0.675784946236559,
+      "aupr": 0.6868884535215793,
+      "n": 529,
+      "positives": 250,
+      "negatives": 279,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "mk-8776": {
+      "auc": 0.6841043553606,
+      "aupr": 0.7249658815921445,
+      "n": 544,
+      "positives": 261,
+      "negatives": 283,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "nilotinib": {
+      "auc": 0.7486358816157331,
+      "aupr": 0.7109018402186027,
+      "n": 663,
+      "positives": 253,
+      "negatives": 410,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "pictilisib": {
+      "auc": 0.5201664532650447,
+      "aupr": 0.514879487659419,
+      "n": 663,
+      "positives": 308,
+      "negatives": 355,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "plx-4720": {
+      "auc": 0.6016554284415485,
+      "aupr": 0.5491873084862882,
+      "n": 662,
+      "positives": 268,
+      "negatives": 394,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "sapitinib": {
+      "auc": 0.5179431294034162,
+      "aupr": 0.4041867007181999,
+      "n": 580,
+      "positives": 218,
+      "negatives": 362,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "staurosporine": {
+      "auc": 0.5424948854595509,
+      "aupr": 0.5936853733389259,
+      "n": 563,
+      "positives": 289,
+      "negatives": 274,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "uprosertib": {
+      "auc": 0.603404204491161,
+      "aupr": 0.6177593450533857,
+      "n": 579,
+      "positives": 280,
+      "negatives": 299,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "xmd8-92": {
+      "auc": 0.5805003453303661,
+      "aupr": 0.6299518721386302,
+      "n": 323,
+      "positives": 166,
+      "negatives": 157,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     }
+    },
+    "heldout_drugs": [
+     "afatinib",
+     "alectinib",
+     "at13148",
+     "azd3759",
+     "azd8835",
+     "belinostat",
+     "buparlisib",
+     "capivasertib",
+     "flavopiridol",
+     "ibrutinib",
+     "idelalisib",
+     "mitoxantrone",
+     "mk-8776",
+     "nilotinib",
+     "pictilisib",
+     "plx-4720",
+     "sapitinib",
+     "staurosporine",
+     "uprosertib",
+     "xmd8-92"
+    ]
+   }
+  },
+  {
+   "fold": 3,
+   "repeat": 1,
+   "train_seed": 51,
+   "metrics": {
+    "auc": 0.6065692933013457,
+    "aupr": 0.6016856546095553,
+    "bce": 0.670536994934082,
+    "macro_auc": 0.6063893830384224,
+    "supported_macro_auc": 0.6063893830384224,
+    "unsupported_macro_auc": NaN,
+    "per_drug": {
+     "afatinib": {
+      "auc": 0.5137251861042184,
+      "aupr": 0.3863928560444662,
+      "n": 664,
+      "positives": 248,
+      "negatives": 416,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "alectinib": {
+      "auc": 0.6598394105839013,
+      "aupr": 0.5593077316043309,
+      "n": 633,
+      "positives": 219,
+      "negatives": 414,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "at13148": {
+      "auc": 0.6218008825151682,
+      "aupr": 0.7022761232487611,
+      "n": 541,
+      "positives": 296,
+      "negatives": 245,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "azd3759": {
+      "auc": 0.5926276365069978,
+      "aupr": 0.6193751277096815,
+      "n": 552,
+      "positives": 267,
+      "negatives": 285,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "azd8835": {
+      "auc": 0.48716492842841347,
+      "aupr": 0.5051014801728451,
+      "n": 634,
+      "positives": 307,
+      "negatives": 327,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "belinostat": {
+      "auc": 0.6709598640900403,
+      "aupr": 0.7282973736012742,
+      "n": 617,
+      "positives": 340,
+      "negatives": 277,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "buparlisib": {
+      "auc": 0.6540915915915915,
+      "aupr": 0.7048680854214446,
+      "n": 547,
+      "positives": 288,
+      "negatives": 259,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "capivasertib": {
+      "auc": 0.5695098552241409,
+      "aupr": 0.5571528343103365,
+      "n": 645,
+      "positives": 294,
+      "negatives": 351,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "flavopiridol": {
+      "auc": 0.661899928955648,
+      "aupr": 0.7062073441797492,
+      "n": 629,
+      "positives": 334,
+      "negatives": 295,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "ibrutinib": {
+      "auc": 0.5929191873324642,
+      "aupr": 0.5846061513334029,
+      "n": 526,
+      "positives": 233,
+      "negatives": 293,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "idelalisib": {
+      "auc": 0.5811468812877263,
+      "aupr": 0.5766095029809275,
+      "n": 635,
+      "positives": 280,
+      "negatives": 355,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "mitoxantrone": {
+      "auc": 0.6953405017921147,
+      "aupr": 0.7145699337813691,
+      "n": 529,
+      "positives": 250,
+      "negatives": 279,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "mk-8776": {
+      "auc": 0.6806452486359882,
+      "aupr": 0.7207276021901792,
+      "n": 544,
+      "positives": 261,
+      "negatives": 283,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "nilotinib": {
+      "auc": 0.7557408657090524,
+      "aupr": 0.7091007073398289,
+      "n": 663,
+      "positives": 253,
+      "negatives": 410,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "pictilisib": {
+      "auc": 0.5206145966709347,
+      "aupr": 0.5171613017697223,
+      "n": 663,
+      "positives": 308,
+      "negatives": 355,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "plx-4720": {
+      "auc": 0.6020437154329874,
+      "aupr": 0.550098702383242,
+      "n": 662,
+      "positives": 268,
+      "negatives": 394,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "sapitinib": {
+      "auc": 0.5270160677175731,
+      "aupr": 0.4045769183865847,
+      "n": 580,
+      "positives": 218,
+      "negatives": 362,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "staurosporine": {
+      "auc": 0.552976536256409,
+      "aupr": 0.6191027607667775,
+      "n": 563,
+      "positives": 289,
+      "negatives": 274,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "uprosertib": {
+      "auc": 0.6052675585284282,
+      "aupr": 0.6242212135753848,
+      "n": 579,
+      "positives": 280,
+      "negatives": 299,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "xmd8-92": {
+      "auc": 0.5824572174046504,
+      "aupr": 0.6383055541215997,
+      "n": 323,
+      "positives": 166,
+      "negatives": 157,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     }
+    },
+    "heldout_drugs": [
+     "afatinib",
+     "alectinib",
+     "at13148",
+     "azd3759",
+     "azd8835",
+     "belinostat",
+     "buparlisib",
+     "capivasertib",
+     "flavopiridol",
+     "ibrutinib",
+     "idelalisib",
+     "mitoxantrone",
+     "mk-8776",
+     "nilotinib",
+     "pictilisib",
+     "plx-4720",
+     "sapitinib",
+     "staurosporine",
+     "uprosertib",
+     "xmd8-92"
+    ]
+   }
+  },
+  {
+   "fold": 3,
+   "repeat": 2,
+   "train_seed": 52,
+   "metrics": {
+    "auc": 0.5981757197444849,
+    "aupr": 0.5938356946432239,
+    "bce": 0.6719657778739929,
+    "macro_auc": 0.6031639013429493,
+    "supported_macro_auc": 0.6031639013429493,
+    "unsupported_macro_auc": NaN,
+    "per_drug": {
+     "afatinib": {
+      "auc": 0.5129012872208436,
+      "aupr": 0.3834481689766009,
+      "n": 664,
+      "positives": 248,
+      "negatives": 416,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "alectinib": {
+      "auc": 0.6607989764630622,
+      "aupr": 0.566953324679667,
+      "n": 633,
+      "positives": 219,
+      "negatives": 414,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "at13148": {
+      "auc": 0.6152027027027027,
+      "aupr": 0.698881137365953,
+      "n": 541,
+      "positives": 296,
+      "negatives": 245,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "azd3759": {
+      "auc": 0.5977133845850582,
+      "aupr": 0.6314158155894705,
+      "n": 552,
+      "positives": 267,
+      "negatives": 285,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "azd8835": {
+      "auc": 0.4877924872246959,
+      "aupr": 0.5148079432925382,
+      "n": 634,
+      "positives": 307,
+      "negatives": 327,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "belinostat": {
+      "auc": 0.6676576767891272,
+      "aupr": 0.7273561740564541,
+      "n": 617,
+      "positives": 340,
+      "negatives": 277,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "buparlisib": {
+      "auc": 0.6474823037323038,
+      "aupr": 0.699769507643595,
+      "n": 547,
+      "positives": 288,
+      "negatives": 259,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "capivasertib": {
+      "auc": 0.567697734364401,
+      "aupr": 0.5532072941382853,
+      "n": 645,
+      "positives": 294,
+      "negatives": 351,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "flavopiridol": {
+      "auc": 0.6617476910585609,
+      "aupr": 0.706864458069034,
+      "n": 629,
+      "positives": 334,
+      "negatives": 295,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "ibrutinib": {
+      "auc": 0.588173255796921,
+      "aupr": 0.5818636383217775,
+      "n": 526,
+      "positives": 233,
+      "negatives": 293,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "idelalisib": {
+      "auc": 0.5807142857142857,
+      "aupr": 0.5768994957680377,
+      "n": 635,
+      "positives": 280,
+      "negatives": 355,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "mitoxantrone": {
+      "auc": 0.6956702508960574,
+      "aupr": 0.7175334480516582,
+      "n": 529,
+      "positives": 250,
+      "negatives": 279,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "mk-8776": {
+      "auc": 0.6800563204852226,
+      "aupr": 0.7195314053466642,
+      "n": 544,
+      "positives": 261,
+      "negatives": 283,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "nilotinib": {
+      "auc": 0.7428709148751568,
+      "aupr": 0.6933664616197481,
+      "n": 663,
+      "positives": 253,
+      "negatives": 410,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "pictilisib": {
+      "auc": 0.5205597219681727,
+      "aupr": 0.5184013541889905,
+      "n": 663,
+      "positives": 308,
+      "negatives": 355,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "plx-4720": {
+      "auc": 0.6031138722630502,
+      "aupr": 0.5481895350247376,
+      "n": 662,
+      "positives": 268,
+      "negatives": 394,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "sapitinib": {
+      "auc": 0.4959830706067211,
+      "aupr": 0.3691020896493308,
+      "n": 580,
+      "positives": 218,
+      "negatives": 362,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "staurosporine": {
+      "auc": 0.5518273432172354,
+      "aupr": 0.61953160222584,
+      "n": 563,
+      "positives": 289,
+      "negatives": 274,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "uprosertib": {
+      "auc": 0.6046225513616819,
+      "aupr": 0.6246970707697277,
+      "n": 579,
+      "positives": 280,
+      "negatives": 299,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "xmd8-92": {
+      "auc": 0.5806921955337273,
+      "aupr": 0.6247988802963289,
+      "n": 323,
+      "positives": 166,
+      "negatives": 157,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     }
+    },
+    "heldout_drugs": [
+     "afatinib",
+     "alectinib",
+     "at13148",
+     "azd3759",
+     "azd8835",
+     "belinostat",
+     "buparlisib",
+     "capivasertib",
+     "flavopiridol",
+     "ibrutinib",
+     "idelalisib",
+     "mitoxantrone",
+     "mk-8776",
+     "nilotinib",
+     "pictilisib",
+     "plx-4720",
+     "sapitinib",
+     "staurosporine",
+     "uprosertib",
+     "xmd8-92"
+    ]
+   }
+  }
+ ]
+}
