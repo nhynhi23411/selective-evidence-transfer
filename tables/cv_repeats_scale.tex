@@ -1,0 +1,14 @@
+\begin{table}[t]
+\caption{Held-out-drug benchmark over the 84-drug cohort (four folds, three seeds). The support rule (\texttt{ood\_abstention}) is numerically identical to ungated fusion: it abstains on none of the 143{,}967 evidence-carrying rows and changes none of the 149{,}442 predictions.}
+\label{tab:cvscale}
+\begin{tabular}{lccccc}
+\toprule
+Method & Macro-AUC & Supported & Unsupported & Worst regret & $\Delta$ supported vs.\ zero \\
+\midrule
+zero & 0.5989 & 0.5994 & 0.5839 & +0.0000 & -- \\
+unnormalized & 0.5987 & 0.6003 & 0.5542 & -0.0409 & +0.0010 [+0.0001, +0.0023] \\
+adaptive\_zero & 0.5942 & 0.5959 & 0.5460 & -0.0658 & -0.0034 [-0.0077, -0.0003] \\
+ood\_abstention & 0.5987 & 0.6003 & 0.5542 & -0.0409 & +0.0010 [+0.0001, +0.0023] \\
+\bottomrule
+\end{tabular}
+\end{table}
