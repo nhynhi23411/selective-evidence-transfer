@@ -1,0 +1,687 @@
+{
+ "method": "adaptive_zero",
+ "fold": 2,
+ "runs": [
+  {
+   "fold": 2,
+   "repeat": 0,
+   "train_seed": 50,
+   "metrics": {
+    "auc": 0.5665003464287508,
+    "aupr": 0.537946047337303,
+    "bce": 0.6880249381065369,
+    "macro_auc": 0.5819752446555393,
+    "supported_macro_auc": 0.5903059770736507,
+    "unsupported_macro_auc": 0.41536059629331185,
+    "per_drug": {
+     "(5z)-7-oxozeaenol": {
+      "auc": 0.5242171080285835,
+      "aupr": 0.42557934112209284,
+      "n": 626,
+      "positives": 260,
+      "negatives": 366,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "apitolisib": {
+      "auc": 0.6042686658506732,
+      "aupr": 0.6695076155987905,
+      "n": 629,
+      "positives": 344,
+      "negatives": 285,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "azd4547": {
+      "auc": 0.6737393170298569,
+      "aupr": 0.6800137375332672,
+      "n": 660,
+      "positives": 302,
+      "negatives": 358,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "azd8931": {
+      "auc": 0.41536059629331185,
+      "aupr": 0.3619947806738351,
+      "n": 637,
+      "positives": 272,
+      "negatives": 365,
+      "evidence_supported": false,
+      "mean_gate": 0.0
+     },
+     "bms-754807": {
+      "auc": 0.48652925982384826,
+      "aupr": 0.46354436005064775,
+      "n": 616,
+      "positives": 288,
+      "negatives": 328,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "bosutinib": {
+      "auc": 0.5846466532741044,
+      "aupr": 0.5725743652123854,
+      "n": 654,
+      "positives": 297,
+      "negatives": 357,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "dabrafenib": {
+      "auc": 0.6615576250708353,
+      "aupr": 0.5176495055125301,
+      "n": 648,
+      "positives": 217,
+      "negatives": 431,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "dasatinib": {
+      "auc": 0.34735880548538434,
+      "aupr": 0.3927136542746133,
+      "n": 598,
+      "positives": 272,
+      "negatives": 326,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "gefitinib": {
+      "auc": 0.601062208469958,
+      "aupr": 0.5894556880525122,
+      "n": 662,
+      "positives": 295,
+      "negatives": 367,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "gsk1059615": {
+      "auc": 0.5857524055955365,
+      "aupr": 0.5765512738292742,
+      "n": 630,
+      "positives": 298,
+      "negatives": 332,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "omipalisib": {
+      "auc": 0.5796479430379746,
+      "aupr": 0.6120421810535974,
+      "n": 636,
+      "positives": 316,
+      "negatives": 320,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "osimertinib": {
+      "auc": 0.6469042135212031,
+      "aupr": 0.6138106488951542,
+      "n": 547,
+      "positives": 242,
+      "negatives": 305,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "pazopanib": {
+      "auc": 0.4859100758396533,
+      "aupr": 0.46516365510596236,
+      "n": 609,
+      "positives": 284,
+      "negatives": 325,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "pha-665752": {
+      "auc": 0.6478226273148147,
+      "aupr": 0.5400491237585665,
+      "n": 240,
+      "positives": 96,
+      "negatives": 144,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "pi-103": {
+      "auc": 0.635780862061948,
+      "aupr": 0.6693686392230584,
+      "n": 627,
+      "positives": 311,
+      "negatives": 316,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "quizartinib": {
+      "auc": 0.7237749857837195,
+      "aupr": 0.6276405998966508,
+      "n": 636,
+      "positives": 229,
+      "negatives": 407,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "ruxolitinib": {
+      "auc": 0.7173750966459262,
+      "aupr": 0.7504363827858148,
+      "n": 660,
+      "positives": 314,
+      "negatives": 346,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "sch772984": {
+      "auc": 0.5086321622144793,
+      "aupr": 0.43678384388087477,
+      "n": 580,
+      "positives": 252,
+      "negatives": 328,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "sunitinib": {
+      "auc": 0.660204991087344,
+      "aupr": 0.7342153028828877,
+      "n": 234,
+      "positives": 132,
+      "negatives": 102,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "taselisib": {
+      "auc": 0.53166176435421,
+      "aupr": 0.5037093073949503,
+      "n": 581,
+      "positives": 263,
+      "negatives": 318,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "zstk474": {
+      "auc": 0.5992727709829613,
+      "aupr": 0.6197056839639774,
+      "n": 632,
+      "positives": 311,
+      "negatives": 321,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     }
+    },
+    "heldout_drugs": [
+     "(5z)-7-oxozeaenol",
+     "apitolisib",
+     "azd4547",
+     "azd8931",
+     "bms-754807",
+     "bosutinib",
+     "dabrafenib",
+     "dasatinib",
+     "gefitinib",
+     "gsk1059615",
+     "omipalisib",
+     "osimertinib",
+     "pazopanib",
+     "pha-665752",
+     "pi-103",
+     "quizartinib",
+     "ruxolitinib",
+     "sch772984",
+     "sunitinib",
+     "taselisib",
+     "zstk474"
+    ]
+   }
+  },
+  {
+   "fold": 2,
+   "repeat": 1,
+   "train_seed": 51,
+   "metrics": {
+    "auc": 0.5774704886546075,
+    "aupr": 0.5485241451370674,
+    "bce": 0.681201159954071,
+    "macro_auc": 0.583372853690404,
+    "supported_macro_auc": 0.5917125278011934,
+    "unsupported_macro_auc": 0.4165793714746172,
+    "per_drug": {
+     "(5z)-7-oxozeaenol": {
+      "auc": 0.5325556956704497,
+      "aupr": 0.42729635579991754,
+      "n": 626,
+      "positives": 260,
+      "negatives": 366,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "apitolisib": {
+      "auc": 0.6040187678498572,
+      "aupr": 0.673784131793096,
+      "n": 629,
+      "positives": 344,
+      "negatives": 285,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "azd4547": {
+      "auc": 0.6731612342299013,
+      "aupr": 0.6835660204453906,
+      "n": 660,
+      "positives": 302,
+      "negatives": 358,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "azd8931": {
+      "auc": 0.4165793714746172,
+      "aupr": 0.36763276342071816,
+      "n": 637,
+      "positives": 272,
+      "negatives": 365,
+      "evidence_supported": false,
+      "mean_gate": 0.0
+     },
+     "bms-754807": {
+      "auc": 0.4870056317750677,
+      "aupr": 0.46410283051093454,
+      "n": 616,
+      "positives": 288,
+      "negatives": 328,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "bosutinib": {
+      "auc": 0.586518782597214,
+      "aupr": 0.5728723836406268,
+      "n": 654,
+      "positives": 297,
+      "negatives": 357,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "dabrafenib": {
+      "auc": 0.6655618163738815,
+      "aupr": 0.5326480403406124,
+      "n": 648,
+      "positives": 217,
+      "negatives": 431,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "dasatinib": {
+      "auc": 0.34709378383255146,
+      "aupr": 0.38734964322464055,
+      "n": 598,
+      "positives": 272,
+      "negatives": 326,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "gefitinib": {
+      "auc": 0.6022537292753891,
+      "aupr": 0.5883433687600591,
+      "n": 662,
+      "positives": 295,
+      "negatives": 367,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "gsk1059615": {
+      "auc": 0.5855805773429288,
+      "aupr": 0.5701963037529401,
+      "n": 630,
+      "positives": 298,
+      "negatives": 332,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "omipalisib": {
+      "auc": 0.5819768591772152,
+      "aupr": 0.6114718630663228,
+      "n": 636,
+      "positives": 316,
+      "negatives": 320,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "osimertinib": {
+      "auc": 0.645440997154857,
+      "aupr": 0.6149199940077864,
+      "n": 547,
+      "positives": 242,
+      "negatives": 305,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "pazopanib": {
+      "auc": 0.4848104008667389,
+      "aupr": 0.4676371281793105,
+      "n": 609,
+      "positives": 284,
+      "negatives": 325,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "pha-665752": {
+      "auc": 0.6474609374999999,
+      "aupr": 0.5474068207983263,
+      "n": 240,
+      "positives": 96,
+      "negatives": 144,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "pi-103": {
+      "auc": 0.6359029671537303,
+      "aupr": 0.6706353419626241,
+      "n": 627,
+      "positives": 311,
+      "negatives": 316,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "quizartinib": {
+      "auc": 0.7239895711511433,
+      "aupr": 0.6384329316988935,
+      "n": 636,
+      "positives": 229,
+      "negatives": 407,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "ruxolitinib": {
+      "auc": 0.7192067670557049,
+      "aupr": 0.7474773163431863,
+      "n": 660,
+      "positives": 314,
+      "negatives": 346,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "sch772984": {
+      "auc": 0.5122495644599303,
+      "aupr": 0.44447581892115295,
+      "n": 580,
+      "positives": 252,
+      "negatives": 328,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "sunitinib": {
+      "auc": 0.6667780748663102,
+      "aupr": 0.7534080219840076,
+      "n": 234,
+      "positives": 132,
+      "negatives": 102,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "taselisib": {
+      "auc": 0.5330009326350528,
+      "aupr": 0.515486417612282,
+      "n": 581,
+      "positives": 263,
+      "negatives": 318,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "zstk474": {
+      "auc": 0.5996834650559446,
+      "aupr": 0.6220330797555521,
+      "n": 632,
+      "positives": 311,
+      "negatives": 321,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     }
+    },
+    "heldout_drugs": [
+     "(5z)-7-oxozeaenol",
+     "apitolisib",
+     "azd4547",
+     "azd8931",
+     "bms-754807",
+     "bosutinib",
+     "dabrafenib",
+     "dasatinib",
+     "gefitinib",
+     "gsk1059615",
+     "omipalisib",
+     "osimertinib",
+     "pazopanib",
+     "pha-665752",
+     "pi-103",
+     "quizartinib",
+     "ruxolitinib",
+     "sch772984",
+     "sunitinib",
+     "taselisib",
+     "zstk474"
+    ]
+   }
+  },
+  {
+   "fold": 2,
+   "repeat": 2,
+   "train_seed": 52,
+   "metrics": {
+    "auc": 0.5546027341049734,
+    "aupr": 0.5293886480478416,
+    "bce": 0.6830271482467651,
+    "macro_auc": 0.5805416827587041,
+    "supported_macro_auc": 0.5885134183873726,
+    "unsupported_macro_auc": 0.42110697018533444,
+    "per_drug": {
+     "(5z)-7-oxozeaenol": {
+      "auc": 0.5243905002101723,
+      "aupr": 0.4217231788820238,
+      "n": 626,
+      "positives": 260,
+      "negatives": 366,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "apitolisib": {
+      "auc": 0.6036923704610364,
+      "aupr": 0.6628698963572066,
+      "n": 629,
+      "positives": 344,
+      "negatives": 285,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "azd4547": {
+      "auc": 0.6775361648599654,
+      "aupr": 0.6746719621839579,
+      "n": 660,
+      "positives": 302,
+      "negatives": 358,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "azd8931": {
+      "auc": 0.42110697018533444,
+      "aupr": 0.3769213957725227,
+      "n": 637,
+      "positives": 272,
+      "negatives": 365,
+      "evidence_supported": false,
+      "mean_gate": 0.0
+     },
+     "bms-754807": {
+      "auc": 0.4839356792005421,
+      "aupr": 0.45782317649157417,
+      "n": 616,
+      "positives": 288,
+      "negatives": 328,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "bosutinib": {
+      "auc": 0.5767242924105669,
+      "aupr": 0.5665795701727399,
+      "n": 654,
+      "positives": 297,
+      "negatives": 357,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "dabrafenib": {
+      "auc": 0.665385396730356,
+      "aupr": 0.5195762940275619,
+      "n": 648,
+      "positives": 217,
+      "negatives": 431,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "dasatinib": {
+      "auc": 0.3448608354384699,
+      "aupr": 0.38218350371600257,
+      "n": 598,
+      "positives": 272,
+      "negatives": 326,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "gefitinib": {
+      "auc": 0.5966794439569575,
+      "aupr": 0.5446625238966305,
+      "n": 662,
+      "positives": 295,
+      "negatives": 367,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "gsk1059615": {
+      "auc": 0.5925295140292715,
+      "aupr": 0.5745272048166994,
+      "n": 630,
+      "positives": 298,
+      "negatives": 332,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "omipalisib": {
+      "auc": 0.5800336234177216,
+      "aupr": 0.5977409601545507,
+      "n": 636,
+      "positives": 316,
+      "negatives": 320,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "osimertinib": {
+      "auc": 0.6451700311610893,
+      "aupr": 0.6098771825630208,
+      "n": 547,
+      "positives": 242,
+      "negatives": 305,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "pazopanib": {
+      "auc": 0.4828223185265439,
+      "aupr": 0.45576944925414525,
+      "n": 609,
+      "positives": 284,
+      "negatives": 325,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "pha-665752": {
+      "auc": 0.6281105324074074,
+      "aupr": 0.49827710503298006,
+      "n": 240,
+      "positives": 96,
+      "negatives": 144,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "pi-103": {
+      "auc": 0.6370171761162441,
+      "aupr": 0.6724863304266722,
+      "n": 627,
+      "positives": 311,
+      "negatives": 316,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "quizartinib": {
+      "auc": 0.7221977833331544,
+      "aupr": 0.6195445582166283,
+      "n": 636,
+      "positives": 229,
+      "negatives": 407,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "ruxolitinib": {
+      "auc": 0.7142502117006002,
+      "aupr": 0.7405574785445688,
+      "n": 660,
+      "positives": 314,
+      "negatives": 346,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "sch772984": {
+      "auc": 0.5042586140147116,
+      "aupr": 0.44238580308385367,
+      "n": 580,
+      "positives": 252,
+      "negatives": 328,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "sunitinib": {
+      "auc": 0.6611333927510399,
+      "aupr": 0.7171787440583954,
+      "n": 234,
+      "positives": 132,
+      "negatives": 102,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "taselisib": {
+      "auc": 0.5308486978979841,
+      "aupr": 0.5210480671935409,
+      "n": 581,
+      "positives": 263,
+      "negatives": 318,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "zstk474": {
+      "auc": 0.598691789123619,
+      "aupr": 0.6168836235041969,
+      "n": 632,
+      "positives": 311,
+      "negatives": 321,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     }
+    },
+    "heldout_drugs": [
+     "(5z)-7-oxozeaenol",
+     "apitolisib",
+     "azd4547",
+     "azd8931",
+     "bms-754807",
+     "bosutinib",
+     "dabrafenib",
+     "dasatinib",
+     "gefitinib",
+     "gsk1059615",
+     "omipalisib",
+     "osimertinib",
+     "pazopanib",
+     "pha-665752",
+     "pi-103",
+     "quizartinib",
+     "ruxolitinib",
+     "sch772984",
+     "sunitinib",
+     "taselisib",
+     "zstk474"
+    ]
+   }
+  }
+ ]
+}

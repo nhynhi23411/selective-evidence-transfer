@@ -224,3 +224,16 @@ Over the 81 drugs that carry evidence the mean utility is +0.0010 and the
 median -0.0006, but the range is -0.0409 to +0.1014: eight drugs lose more
 than .01 AUC, eight gain more, and 65 move less. Coverage does not predict
 which drugs are harmed (Spearman rho = -0.160, p = 0.153, n = 81).
+
+### The support rule at 84-drug scale
+
+`results_80drug_summary/{adaptive_zero,ood_abstention}/` runs the support rule
+itself end-to-end on the larger cohort. It leaves all 143,967 evidence-carrying
+rows active and changes none of the 149,442 predictions, so its scores match
+ungated fusion to every digit. `adaptive_zero` loses 0.0034 supported AUC
+against the no-evidence control (1/4 fold wins, worst-drug regret -0.0658).
+
+```bash
+python analyze_cv_repeats.py --root results_80drug_summary \
+  --methods zero unnormalized adaptive_zero ood_abstention
+```

@@ -1,0 +1,717 @@
+{
+ "method": "adaptive_zero",
+ "fold": 0,
+ "runs": [
+  {
+   "fold": 0,
+   "repeat": 0,
+   "train_seed": 50,
+   "metrics": {
+    "auc": 0.6070537478211339,
+    "aupr": 0.5987563379274216,
+    "bce": 0.6726683378219604,
+    "macro_auc": 0.6086255843253366,
+    "supported_macro_auc": 0.6075198500001319,
+    "unsupported_macro_auc": 0.6318460051546393,
+    "per_drug": {
+     "at7867": {
+      "auc": 0.6366935483870968,
+      "aupr": 0.6554957851178496,
+      "n": 638,
+      "positives": 328,
+      "negatives": 310,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "axitinib": {
+      "auc": 0.6487978927203065,
+      "aupr": 0.6203176098373362,
+      "n": 650,
+      "positives": 290,
+      "negatives": 360,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "azd1480": {
+      "auc": 0.5224204787311584,
+      "aupr": 0.5344781756504491,
+      "n": 642,
+      "positives": 309,
+      "negatives": 333,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "azd5363": {
+      "auc": 0.6318460051546393,
+      "aupr": 0.6387464460160776,
+      "n": 547,
+      "positives": 256,
+      "negatives": 291,
+      "evidence_supported": false,
+      "mean_gate": 0.0
+     },
+     "bi-2536": {
+      "auc": 0.6066361556064074,
+      "aupr": 0.6737544368658074,
+      "n": 267,
+      "positives": 152,
+      "negatives": 115,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "cabozantinib": {
+      "auc": 0.5805211151745805,
+      "aupr": 0.5861316820925129,
+      "n": 636,
+      "positives": 303,
+      "negatives": 333,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "crizotinib": {
+      "auc": 0.6964491475602587,
+      "aupr": 0.6476145955563031,
+      "n": 593,
+      "positives": 243,
+      "negatives": 350,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "dactolisib": {
+      "auc": 0.5951445385282346,
+      "aupr": 0.5847823454902082,
+      "n": 659,
+      "positives": 317,
+      "negatives": 342,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "erlotinib": {
+      "auc": 0.568298767255073,
+      "aupr": 0.5561605898309154,
+      "n": 599,
+      "positives": 282,
+      "negatives": 317,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "lapatinib": {
+      "auc": 0.5454100802596767,
+      "aupr": 0.5589737616591188,
+      "n": 601,
+      "positives": 282,
+      "negatives": 319,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "linifanib": {
+      "auc": 0.6692691499676795,
+      "aupr": 0.6304433380980479,
+      "n": 636,
+      "positives": 272,
+      "negatives": 364,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "masitinib": {
+      "auc": 0.6779085084725465,
+      "aupr": 0.7488388148614539,
+      "n": 635,
+      "positives": 342,
+      "negatives": 293,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "mk-2206": {
+      "auc": 0.6185138480220447,
+      "aupr": 0.584051004379045,
+      "n": 656,
+      "positives": 305,
+      "negatives": 351,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "niraparib": {
+      "auc": 0.7358668114368441,
+      "aupr": 0.7148383855956735,
+      "n": 532,
+      "positives": 225,
+      "negatives": 307,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "pd173074": {
+      "auc": 0.7060640220611526,
+      "aupr": 0.7114829491605672,
+      "n": 661,
+      "positives": 287,
+      "negatives": 374,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "pf-00299804": {
+      "auc": 0.6050625099538143,
+      "aupr": 0.618252288548659,
+      "n": 635,
+      "positives": 299,
+      "negatives": 336,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "refametinib": {
+      "auc": 0.3961003227190478,
+      "aupr": 0.41627300654169797,
+      "n": 655,
+      "positives": 321,
+      "negatives": 334,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "rucaparib": {
+      "auc": 0.5020077220077219,
+      "aupr": 0.470195934576429,
+      "n": 646,
+      "positives": 296,
+      "negatives": 350,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "savolitinib": {
+      "auc": 0.6660985770708219,
+      "aupr": 0.7546646619688886,
+      "n": 547,
+      "positives": 303,
+      "negatives": 244,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "selumetinib": {
+      "auc": 0.415595969433623,
+      "aupr": 0.3621464227891247,
+      "n": 660,
+      "positives": 284,
+      "negatives": 376,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "sorafenib": {
+      "auc": 0.717480533926585,
+      "aupr": 0.737697496614637,
+      "n": 600,
+      "positives": 310,
+      "negatives": 290,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "ulixertinib": {
+      "auc": 0.6475771507080955,
+      "aupr": 0.6256215186465897,
+      "n": 553,
+      "positives": 249,
+      "negatives": 304,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     }
+    },
+    "heldout_drugs": [
+     "at7867",
+     "axitinib",
+     "azd1480",
+     "azd5363",
+     "bi-2536",
+     "cabozantinib",
+     "crizotinib",
+     "dactolisib",
+     "erlotinib",
+     "lapatinib",
+     "linifanib",
+     "masitinib",
+     "mk-2206",
+     "niraparib",
+     "pd173074",
+     "pf-00299804",
+     "refametinib",
+     "rucaparib",
+     "savolitinib",
+     "selumetinib",
+     "sorafenib",
+     "ulixertinib"
+    ]
+   }
+  },
+  {
+   "fold": 0,
+   "repeat": 1,
+   "train_seed": 51,
+   "metrics": {
+    "auc": 0.5966120511284381,
+    "aupr": 0.5870926654129505,
+    "bce": 0.67457115650177,
+    "macro_auc": 0.6032547046234987,
+    "supported_macro_auc": 0.6039204881974536,
+    "unsupported_macro_auc": 0.5892732495704467,
+    "per_drug": {
+     "at7867": {
+      "auc": 0.6185041306058222,
+      "aupr": 0.6652433826521131,
+      "n": 638,
+      "positives": 328,
+      "negatives": 310,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "axitinib": {
+      "auc": 0.645028735632184,
+      "aupr": 0.6045334880498343,
+      "n": 650,
+      "positives": 290,
+      "negatives": 360,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "azd1480": {
+      "auc": 0.5184310524116349,
+      "aupr": 0.5082121678113947,
+      "n": 642,
+      "positives": 309,
+      "negatives": 333,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "azd5363": {
+      "auc": 0.5892732495704467,
+      "aupr": 0.6140695488894188,
+      "n": 547,
+      "positives": 256,
+      "negatives": 291,
+      "evidence_supported": false,
+      "mean_gate": 0.0
+     },
+     "bi-2536": {
+      "auc": 0.6070080091533181,
+      "aupr": 0.6788031018617375,
+      "n": 267,
+      "positives": 152,
+      "negatives": 115,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "cabozantinib": {
+      "auc": 0.5792178316930792,
+      "aupr": 0.5842443986902535,
+      "n": 636,
+      "positives": 303,
+      "negatives": 333,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "crizotinib": {
+      "auc": 0.6951793062904175,
+      "aupr": 0.6241893319851208,
+      "n": 593,
+      "positives": 243,
+      "negatives": 350,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "dactolisib": {
+      "auc": 0.5726059365026657,
+      "aupr": 0.5735904082561791,
+      "n": 659,
+      "positives": 317,
+      "negatives": 342,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "erlotinib": {
+      "auc": 0.5640423294628274,
+      "aupr": 0.5518619992120977,
+      "n": 599,
+      "positives": 282,
+      "negatives": 317,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "lapatinib": {
+      "auc": 0.5472553858467284,
+      "aupr": 0.54815087621634,
+      "n": 601,
+      "positives": 282,
+      "negatives": 319,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "linifanib": {
+      "auc": 0.6566641079508726,
+      "aupr": 0.6176134468905282,
+      "n": 636,
+      "positives": 272,
+      "negatives": 364,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "masitinib": {
+      "auc": 0.6772997624892722,
+      "aupr": 0.7458434951007016,
+      "n": 635,
+      "positives": 342,
+      "negatives": 293,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "mk-2206": {
+      "auc": 0.5919760870580543,
+      "aupr": 0.5522137406748201,
+      "n": 656,
+      "positives": 305,
+      "negatives": 351,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "niraparib": {
+      "auc": 0.7347882736156353,
+      "aupr": 0.6996769098746729,
+      "n": 532,
+      "positives": 225,
+      "negatives": 307,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "pd173074": {
+      "auc": 0.6956716167620042,
+      "aupr": 0.7014137904469344,
+      "n": 661,
+      "positives": 287,
+      "negatives": 374,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "pf-00299804": {
+      "auc": 0.601723005255614,
+      "aupr": 0.6053962622342051,
+      "n": 635,
+      "positives": 299,
+      "negatives": 336,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "refametinib": {
+      "auc": 0.399756561643069,
+      "aupr": 0.41613248170854683,
+      "n": 655,
+      "positives": 321,
+      "negatives": 334,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "rucaparib": {
+      "auc": 0.5028426640926641,
+      "aupr": 0.4801655406260249,
+      "n": 646,
+      "positives": 296,
+      "negatives": 350,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "savolitinib": {
+      "auc": 0.6677757939728399,
+      "aupr": 0.7606514957700625,
+      "n": 547,
+      "positives": 303,
+      "negatives": 244,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "selumetinib": {
+      "auc": 0.42295662271501344,
+      "aupr": 0.37599825778031126,
+      "n": 660,
+      "positives": 284,
+      "negatives": 376,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "sorafenib": {
+      "auc": 0.7181979977753059,
+      "aupr": 0.7459526288191497,
+      "n": 600,
+      "positives": 310,
+      "negatives": 290,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "ulixertinib": {
+      "auc": 0.6654050412175017,
+      "aupr": 0.6130694059701021,
+      "n": 553,
+      "positives": 249,
+      "negatives": 304,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     }
+    },
+    "heldout_drugs": [
+     "at7867",
+     "axitinib",
+     "azd1480",
+     "azd5363",
+     "bi-2536",
+     "cabozantinib",
+     "crizotinib",
+     "dactolisib",
+     "erlotinib",
+     "lapatinib",
+     "linifanib",
+     "masitinib",
+     "mk-2206",
+     "niraparib",
+     "pd173074",
+     "pf-00299804",
+     "refametinib",
+     "rucaparib",
+     "savolitinib",
+     "selumetinib",
+     "sorafenib",
+     "ulixertinib"
+    ]
+   }
+  },
+  {
+   "fold": 0,
+   "repeat": 2,
+   "train_seed": 52,
+   "metrics": {
+    "auc": 0.6071724916648977,
+    "aupr": 0.5975616817421581,
+    "bce": 0.6701285243034363,
+    "macro_auc": 0.60010261076323,
+    "supported_macro_auc": 0.6007841712250366,
+    "unsupported_macro_auc": 0.5857898410652921,
+    "per_drug": {
+     "at7867": {
+      "auc": 0.6091020849724627,
+      "aupr": 0.648669446160042,
+      "n": 638,
+      "positives": 328,
+      "negatives": 310,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "axitinib": {
+      "auc": 0.6474712643678162,
+      "aupr": 0.614964025165347,
+      "n": 650,
+      "positives": 290,
+      "negatives": 360,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "azd1480": {
+      "auc": 0.5172939930221484,
+      "aupr": 0.5054728139924899,
+      "n": 642,
+      "positives": 309,
+      "negatives": 333,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "azd5363": {
+      "auc": 0.5857898410652921,
+      "aupr": 0.6035625300315965,
+      "n": 547,
+      "positives": 256,
+      "negatives": 291,
+      "evidence_supported": false,
+      "mean_gate": 0.0
+     },
+     "bi-2536": {
+      "auc": 0.5875,
+      "aupr": 0.6564108587608648,
+      "n": 267,
+      "positives": 152,
+      "negatives": 115,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "cabozantinib": {
+      "auc": 0.578999791871079,
+      "aupr": 0.584814032296678,
+      "n": 636,
+      "positives": 303,
+      "negatives": 333,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "crizotinib": {
+      "auc": 0.6917695473251029,
+      "aupr": 0.6347267260549599,
+      "n": 593,
+      "positives": 243,
+      "negatives": 350,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "dactolisib": {
+      "auc": 0.5768904385042523,
+      "aupr": 0.6036097223630845,
+      "n": 659,
+      "positives": 317,
+      "negatives": 342,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "erlotinib": {
+      "auc": 0.5598586034856926,
+      "aupr": 0.557529222523622,
+      "n": 599,
+      "positives": 282,
+      "negatives": 317,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "lapatinib": {
+      "auc": 0.5450710331488028,
+      "aupr": 0.5527282230037871,
+      "n": 601,
+      "positives": 282,
+      "negatives": 319,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "linifanib": {
+      "auc": 0.6582397382029734,
+      "aupr": 0.6257276109421306,
+      "n": 636,
+      "positives": 272,
+      "negatives": 364,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "masitinib": {
+      "auc": 0.6897840448675727,
+      "aupr": 0.7536839113545333,
+      "n": 635,
+      "positives": 342,
+      "negatives": 293,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "mk-2206": {
+      "auc": 0.6007799729111205,
+      "aupr": 0.6051026862946923,
+      "n": 656,
+      "positives": 305,
+      "negatives": 351,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "niraparib": {
+      "auc": 0.7364458921462178,
+      "aupr": 0.7198359764189652,
+      "n": 532,
+      "positives": 225,
+      "negatives": 307,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "pd173074": {
+      "auc": 0.703241163427677,
+      "aupr": 0.706326860794844,
+      "n": 661,
+      "positives": 287,
+      "negatives": 374,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "pf-00299804": {
+      "auc": 0.5950987418378723,
+      "aupr": 0.6129289751290968,
+      "n": 635,
+      "positives": 299,
+      "negatives": 336,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "refametinib": {
+      "auc": 0.3901775887477381,
+      "aupr": 0.40762220216324047,
+      "n": 655,
+      "positives": 321,
+      "negatives": 334,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "rucaparib": {
+      "auc": 0.49965733590733585,
+      "aupr": 0.4640780939400505,
+      "n": 646,
+      "positives": 296,
+      "negatives": 350,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "savolitinib": {
+      "auc": 0.6620678461288751,
+      "aupr": 0.755189359603454,
+      "n": 547,
+      "positives": 303,
+      "negatives": 244,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "selumetinib": {
+      "auc": 0.37278524872640095,
+      "aupr": 0.35130173264483056,
+      "n": 660,
+      "positives": 284,
+      "negatives": 376,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "sorafenib": {
+      "auc": 0.7315628476084539,
+      "aupr": 0.7430712350635675,
+      "n": 600,
+      "positives": 310,
+      "negatives": 290,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     },
+     "ulixertinib": {
+      "auc": 0.6626704185161699,
+      "aupr": 0.6168906732029242,
+      "n": 553,
+      "positives": 249,
+      "negatives": 304,
+      "evidence_supported": true,
+      "mean_gate": 0.0
+     }
+    },
+    "heldout_drugs": [
+     "at7867",
+     "axitinib",
+     "azd1480",
+     "azd5363",
+     "bi-2536",
+     "cabozantinib",
+     "crizotinib",
+     "dactolisib",
+     "erlotinib",
+     "lapatinib",
+     "linifanib",
+     "masitinib",
+     "mk-2206",
+     "niraparib",
+     "pd173074",
+     "pf-00299804",
+     "refametinib",
+     "rucaparib",
+     "savolitinib",
+     "selumetinib",
+     "sorafenib",
+     "ulixertinib"
+    ]
+   }
+  }
+ ]
+}
